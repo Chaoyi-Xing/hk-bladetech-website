@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="yandex-verification" content="fd6e08b3f2c3fce7" />
@@ -7,7 +7,7 @@
   
   
   <title>Weima® Compatible Model WLK-18 Jumbo Counter Knife | HK BladeTech (HK-Blade Tech)</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <link rel="canonical" href="https://www.hk-bladetech.com/products/weima-wlk18/">
   <meta name="description" content="Weima® Compatible Model WLK-18 Jumbo Counter Knife. D2 Tool Steel; 56-58 HRc. View specifications and request a quote from HK BladeTech.">
 <meta property="og:type" content="website">
@@ -106,7 +106,7 @@
   .dropdown-trigger:hover .arrow-desktop { transform: rotate(225deg) translate(-2px, -2px); }
   
   .dropdown-content { display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%); background-color: #fff; min-width: 260px; width: max-content; box-shadow: 0 10px 30px rgba(0,0,0,0.15); border-top: none; padding: 5px 0; z-index: 10001; border-radius: 4px; }
-  .dropdown:hover .dropdown-content { display: block; }
+  .dropdown:focus-within .dropdown-content, .dropdown:hover .dropdown-content { display: block; }
   .dropdown-content a { color: #222; font-size: 16px; font-weight: 500; white-space: nowrap; padding: 12px 20px; display: block; border-bottom: 1px solid #eee; text-decoration: none; text-align: left; transition: all 0.2s; }
   .dropdown-content a:last-child { border-bottom: none; }
   .dropdown-content a:hover { color: #cc0000; background-color: #f9f9f9; padding-left: 25px; }
@@ -117,7 +117,7 @@
   /* =========================================
      3. 手机端样式
      ========================================= */
-  @media (max-width: 768px) {
+  @media (max-width: 990px) {
     .custom-header { display: block; }
     .header-top { border-bottom: 1px solid #f0f0f0; height: auto; background: #fff; }
     .header-top-container { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 12px 15px; gap: 15px; box-sizing: border-box; }
@@ -161,6 +161,20 @@
     .mobile-dropdown-link:last-child { border-bottom: none; }
     .mobile-dropdown-link:active { background-color: #f5f5f5; color: #cc0000; }
   }
+  @media (max-width: 990px) {
+    .mobile-scroll-container { gap:8px; justify-content:space-between; padding:0 12px; }
+    .mobile-nav-item {font-size:clamp(12px,3.5vw,15px)}
+    #nav-contact-mobile { order: -1; color: #b40000; }
+    #nav-home-mobile { display:none; }
+    .header-top-container { gap: 10px; }
+    .header-logo img { height: clamp(26px, 9vw, 38px); }
+    .contact-text .email-link, .contact-text .whatsapp-link { font-size:clamp(12px,3.55vw,15px) !important; }
+    .header-search-input { font-size:16px; }
+  }
+  @media (min-width:991px) and (max-width:1120px) {
+    .header-search-wrapper { width:34vw; }
+    .header-top-container { gap:20px; }
+  }
 </style>
 
 <div class="custom-header">
@@ -174,7 +188,7 @@
         
         <form action="/products/" method="GET" style="margin:0; width:100%;">
           <input type="hidden" name="cat" value="all">
-          <input type="text" name="q" class="header-search-input" placeholder="Search by product name or number...">
+          <input type="search" aria-label="Search products" maxlength="100" name="q" class="header-search-input" placeholder="Search by product name or number...">
         </form>
         
       </div>
@@ -206,7 +220,7 @@
 
       <a href="/#custom-manufacturing" class="nav-item" id="nav-custom-desktop">Custom Manufacturing</a>
 
-      <a href="/contact" class="nav-item" id="nav-contact-desktop">Contact</a>
+      <a href="/contact/" class="nav-item" id="nav-contact-desktop">Request Quote</a>
       <a href="/#faq-section" class="nav-item">FAQs</a>
     </nav>
 
@@ -214,12 +228,12 @@
         <a href="/" class="mobile-nav-item" id="nav-home-mobile">Home</a>
         
         <div class="mobile-nav-item" id="nav-products-mobile" onclick="toggleMobilePanel('panel-products', this)">
-            Product Catalog <span class="mobile-nav-arrow"></span>
+            Catalog <span class="mobile-nav-arrow"></span>
         </div>
         
-        <a href="/#custom-manufacturing" class="mobile-nav-item" id="nav-custom-mobile">Custom Manufacturing</a>
+        <a href="/#custom-manufacturing" class="mobile-nav-item" id="nav-custom-mobile">Custom</a>
         
-        <a href="/contact" class="mobile-nav-item" id="nav-contact-mobile">Contact</a>
+        <a href="/contact/" class="mobile-nav-item" id="nav-contact-mobile">Request Quote</a>
         <a href="/#faq-section" class="mobile-nav-item">FAQs</a>
     </div>
 
@@ -441,6 +455,24 @@ html, body {
   .spec-table th { white-space: normal; width: 45%; }
   .purchase-box { margin-top: 20px; }
 }
+.sku-stock-line { flex-wrap:wrap; gap:8px; }
+.sku-group,.sku-value,.spec-table td { min-width:0; overflow-wrap:anywhere; }
+.qty-input { width:98px; font-size:16px; }
+.fit-note { color:#6f4319; background:#fff6e9; padding:12px; line-height:1.45; }
+@media(max-width:768px) {
+  .breadcrumbs .current, .breadcrumbs .separator:last-of-type {display:none}
+  .breadcrumbs .separator:has(+ .current){display:none}
+  .product-top-overview {gap:16px}
+  .col-img {display:flex;gap:8px;flex-basis:auto}
+  .main-image-box {height:215px;flex:1;min-width:0;margin-bottom:0}
+  .thumb-gallery {flex-direction:column;gap:6px;padding:2px;max-height:215px}
+  .thumb-item {width:52px;height:52px;flex-shrink:0}
+  .product-title {font-size:23px}
+  .specs-list-vertical {margin-top:0;gap:4px}
+  .spec-item-row {font-size:16px}
+  .purchase-box {margin-top:4px}
+  .action-area {gap:10px}
+}
 </style>
 
 <div class="page-intro-container">
@@ -489,6 +521,7 @@ html, body {
         <div class="col-info">
           <h1 class="product-title">Weima® Compatible Model WLK-18 Jumbo Counter Knife</h1>
           
+          
           <div class="specs-list-vertical">
             
               
@@ -512,27 +545,23 @@ html, body {
               Availability: Confirm on Enquiry
             </span>
             <span class="sku-group">
-              <span class="sku-label">SKU:</span>
+              <span class="sku-label">HK SKU:</span>
               <span class="sku-value">HK-WEIMA-WLK18</span>
             </span>
           </div>
           
           <div class="purchase-box">
-            <!-- <div class="price-row">
-              <span class="product-price">$120.50</span>
-            </div> -->
-            
-            <div class="action-area">
+            <form class="action-area" action="/contact/" method="get">
+              <input type="hidden" name="inquiry" value="HK-WEIMA-WLK18">
               <div class="qty-wrapper">
-                <span class="qty-unit-label">EACH</span>
-                <input type="number" class="qty-input" value="1" min="1">
+                <label for="quote-qty" class="qty-unit-label">Quantity (pieces)</label>
+                <input type="number" name="qty" id="quote-qty" class="qty-input" value="1" min="1" step="1" required inputmode="numeric">
               </div>
-              
               <div class="button-group">
-                <a href="/contact?inquiry=HK-WEIMA-WLK18" class="btn-primary">REQUEST FACTORY QUOTE</a>
-                <div class="trust-badge-text">Manufacturing in Ma'anshan, Anhui Province, China &middot; International sales and export coordination from Hong Kong.</div>
+                <button class="btn-primary" type="submit">Request a Quote</button>
+                <div class="trust-badge-text">We’ll check fit, availability and lead time against your drawing or machine reference.</div>
               </div>
-            </div>
+            </form>
           </div>
           
         </div>
@@ -700,7 +729,7 @@ html, body {
 </div>
 
 
-<script type="application/ld+json">{"@context":"https://schema.org/","@type":"Product","name":"Weima® Compatible Model WLK-18 Jumbo Counter Knife","image":"https://www.hk-bladetech.com/images/products/weima-wlk18/1.webp","description":"Weima® Compatible Model WLK-18 Jumbo Counter Knife. D2 Tool Steel; 56-58 HRc. View specifications and request a quote from HK BladeTech.","sku":"HK-WEIMA-WLK18","brand":{"@type":"Brand","name":"HK BladeTech"},"offers":{"@type":"Offer","url":"https://www.hk-bladetech.com/products/weima-wlk18/","availability":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org/","@type":"Product","name":"Weima® Compatible Model WLK-18 Jumbo Counter Knife","image":"https://www.hk-bladetech.com/images/products/weima-wlk18/1.webp","description":"Weima® Compatible Model WLK-18 Jumbo Counter Knife. D2 Tool Steel; 56-58 HRc. View specifications and request a quote from HK BladeTech.","sku":"HK-WEIMA-WLK18","brand":{"@type":"Brand","name":"HK BladeTech"},"url":"https://www.hk-bladetech.com/products/weima-wlk18/"}</script>
 
 <script>
 function switchImage(thumb, src) {
@@ -1035,6 +1064,7 @@ function switchImage(thumb, src) {
 
 
 
+    
   </div>
 </body>
 </html>

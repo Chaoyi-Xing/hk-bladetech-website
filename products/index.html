@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="yandex-verification" content="fd6e08b3f2c3fce7" />
@@ -7,7 +7,7 @@
   
   
   <title>Industrial Machine Knives &amp; Blades | HK BladeTech (HK-Blade Tech)</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <link rel="canonical" href="https://www.hk-bladetech.com/products/">
   <meta name="description" content="Browse HK BladeTech granulator blades, shredder cutters, circular knives and custom industrial cutting tools. Review specifications and request a quote.">
 <meta property="og:type" content="website">
@@ -104,7 +104,7 @@
   .dropdown-trigger:hover .arrow-desktop { transform: rotate(225deg) translate(-2px, -2px); }
   
   .dropdown-content { display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%); background-color: #fff; min-width: 260px; width: max-content; box-shadow: 0 10px 30px rgba(0,0,0,0.15); border-top: none; padding: 5px 0; z-index: 10001; border-radius: 4px; }
-  .dropdown:hover .dropdown-content { display: block; }
+  .dropdown:focus-within .dropdown-content, .dropdown:hover .dropdown-content { display: block; }
   .dropdown-content a { color: #222; font-size: 16px; font-weight: 500; white-space: nowrap; padding: 12px 20px; display: block; border-bottom: 1px solid #eee; text-decoration: none; text-align: left; transition: all 0.2s; }
   .dropdown-content a:last-child { border-bottom: none; }
   .dropdown-content a:hover { color: #cc0000; background-color: #f9f9f9; padding-left: 25px; }
@@ -115,7 +115,7 @@
   /* =========================================
      3. 手机端样式
      ========================================= */
-  @media (max-width: 768px) {
+  @media (max-width: 990px) {
     .custom-header { display: block; }
     .header-top { border-bottom: 1px solid #f0f0f0; height: auto; background: #fff; }
     .header-top-container { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 12px 15px; gap: 15px; box-sizing: border-box; }
@@ -159,6 +159,20 @@
     .mobile-dropdown-link:last-child { border-bottom: none; }
     .mobile-dropdown-link:active { background-color: #f5f5f5; color: #cc0000; }
   }
+  @media (max-width: 990px) {
+    .mobile-scroll-container { gap:8px; justify-content:space-between; padding:0 12px; }
+    .mobile-nav-item {font-size:clamp(12px,3.5vw,15px)}
+    #nav-contact-mobile { order: -1; color: #b40000; }
+    #nav-home-mobile { display:none; }
+    .header-top-container { gap: 10px; }
+    .header-logo img { height: clamp(26px, 9vw, 38px); }
+    .contact-text .email-link, .contact-text .whatsapp-link { font-size:clamp(12px,3.55vw,15px) !important; }
+    .header-search-input { font-size:16px; }
+  }
+  @media (min-width:991px) and (max-width:1120px) {
+    .header-search-wrapper { width:34vw; }
+    .header-top-container { gap:20px; }
+  }
 </style>
 
 <div class="custom-header">
@@ -172,7 +186,7 @@
         
         <form action="/products/" method="GET" style="margin:0; width:100%;">
           <input type="hidden" name="cat" value="all">
-          <input type="text" name="q" class="header-search-input" placeholder="Search by product name or number...">
+          <input type="search" aria-label="Search products" maxlength="100" name="q" class="header-search-input" placeholder="Search by product name or number...">
         </form>
         
       </div>
@@ -204,7 +218,7 @@
 
       <a href="/#custom-manufacturing" class="nav-item" id="nav-custom-desktop">Custom Manufacturing</a>
 
-      <a href="/contact" class="nav-item" id="nav-contact-desktop">Contact</a>
+      <a href="/contact/" class="nav-item" id="nav-contact-desktop">Request Quote</a>
       <a href="/#faq-section" class="nav-item">FAQs</a>
     </nav>
 
@@ -212,12 +226,12 @@
         <a href="/" class="mobile-nav-item" id="nav-home-mobile">Home</a>
         
         <div class="mobile-nav-item" id="nav-products-mobile" onclick="toggleMobilePanel('panel-products', this)">
-            Product Catalog <span class="mobile-nav-arrow"></span>
+            Catalog <span class="mobile-nav-arrow"></span>
         </div>
         
-        <a href="/#custom-manufacturing" class="mobile-nav-item" id="nav-custom-mobile">Custom Manufacturing</a>
+        <a href="/#custom-manufacturing" class="mobile-nav-item" id="nav-custom-mobile">Custom</a>
         
-        <a href="/contact" class="mobile-nav-item" id="nav-contact-mobile">Contact</a>
+        <a href="/contact/" class="mobile-nav-item" id="nav-contact-mobile">Request Quote</a>
         <a href="/#faq-section" class="mobile-nav-item">FAQs</a>
     </div>
 
@@ -466,6 +480,37 @@ html, body {
   .product-grid.list-mode .card-content-wrapper { width: 100%; padding: 20px; box-sizing: border-box; }
   .card-bottom-row { justify-content: space-between; flex-direction: row; }
 }
+.catalog-actions { gap:12px;flex-wrap:wrap }
+.catalog-actions #unlisted { background:white; color:#b20000; border:1px solid #be0000; }
+.card-bottom-row { gap:18px;justify-content:space-between;flex-wrap:wrap }
+.quick-quote {color:#af0000;font-size:15px;font-weight:700;text-decoration:none;}
+.card-title { display:block;overflow:visible }
+.page-header-title,.card-part-no {overflow-wrap:anywhere}
+.product-grid.list-mode .product-card {height:auto;min-height:204px}
+.product-grid.list-mode .card-img-container {width:32%;max-height:226px}
+.product-grid.list-mode .card-content-wrapper {min-width:0;flex:1;gap:12px}
+.product-grid.grid-mode {grid-template-columns:repeat(auto-fill,minmax(min(100%,265px),1fr))}
+.product-grid.grid-mode .product-card {display:flex;border:1px solid #e5e5e5}
+.product-grid.grid-mode .card-content-wrapper {display:flex;flex-direction:column;justify-content:space-between}
+@media(max-width:991px){
+  .catalog-sidebar {padding:10px;margin:0}
+  .catalog-sidebar .sidebar-header {display:none}
+  .category-nav {margin:0;flex-wrap:wrap;gap:6px;white-space:normal}
+  .category-nav a {font-size:12px;padding:7px 10px}
+  .catalog-main .page-header-title {font-size:21px;margin-bottom:8px}
+  .header-meta-row {margin-bottom:14px;gap:10px;padding-bottom:10px;flex-direction:row}
+  .view-toggle {display:none}
+  .catalog-actions {gap:8px;margin-bottom:14px}
+  .catalog-main .catalog-actions a {padding:10px 8px;font-size:12px;min-height:42px;box-sizing:border-box}
+  .product-grid.list-mode .product-card {flex-direction:row;align-items:center;min-height:0;margin-bottom:12px}
+  .product-grid.list-mode .card-img-container {width:28%;height:120px;border-bottom:0}
+  .product-grid.list-mode .card-content-wrapper {padding:14px 12px;gap:4px}
+  .card-title {font-size:16px;margin-bottom:5px}
+  .card-part-no {font-size:12px}
+  .card-bottom-row {gap:8px}
+  .quick-quote,.card-btn {font-size:13px}
+  .card-btn {padding:10px;text-transform:none}
+}
 </style>
 
 <div class="page-intro-container">
@@ -540,6 +585,7 @@ html, body {
     </div>
 
     <div class="catalog-actions">
+      <a id="unlisted" href="/contact/">Request a custom quote</a>
       <a class="catalog-download" href="/downloads/hk-bladetech-product-catalog-2026.pdf" download="hk-bladetech-product-catalog-2026.pdf">Download PDF Catalog</a>
     </div>
 
@@ -548,25 +594,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="cumberland">
+        <div class="product-card" data-cat="granulator" data-brand="cumberland">
           
-          <div class="card-img-container">
-            <img src="/images/products/cumberland-1012-rotor/1.webp" alt="Cumberland® Compatible Model 1012 Rotor Knife">
-          </div>
+          <a class="card-img-container" href="/products/cumberland-1012-rotor/">
+            <img loading="lazy" src="/images/products/cumberland-1012-rotor/1.webp" alt="Cumberland® Compatible Model 1012 Rotor Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/cumberland-1012-rotor/" class="card-title">Cumberland® Compatible Model 1012 Rotor Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-CUM-1012-ROTOR
+                <span>HK SKU:</span>HK-CUM-1012-ROTOR
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $34.73
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-CUM-1012-ROTOR">Request Quote →</a>
               <a href="/products/cumberland-1012-rotor/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -575,25 +618,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="cumberland">
+        <div class="product-card" data-cat="granulator" data-brand="cumberland">
           
-          <div class="card-img-container">
-            <img src="/images/products/cumberland-1012-bed/1.webp" alt="Cumberland® Compatible Model 1012 Bed Knife">
-          </div>
+          <a class="card-img-container" href="/products/cumberland-1012-bed/">
+            <img loading="lazy" src="/images/products/cumberland-1012-bed/1.webp" alt="Cumberland® Compatible Model 1012 Bed Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/cumberland-1012-bed/" class="card-title">Cumberland® Compatible Model 1012 Bed Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-CUM-1012-BED
+                <span>HK SKU:</span>HK-CUM-1012-BED
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $34.97
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-CUM-1012-BED">Request Quote →</a>
               <a href="/products/cumberland-1012-bed/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -602,25 +642,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="cumberland">
+        <div class="product-card" data-cat="granulator" data-brand="cumberland">
           
-          <div class="card-img-container">
-            <img src="/images/products/cumberland-1216-rotor/1.webp" alt="Cumberland® Compatible Model 1216 Rotor Knife">
-          </div>
+          <a class="card-img-container" href="/products/cumberland-1216-rotor/">
+            <img loading="lazy" src="/images/products/cumberland-1216-rotor/1.webp" alt="Cumberland® Compatible Model 1216 Rotor Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/cumberland-1216-rotor/" class="card-title">Cumberland® Compatible Model 1216 Rotor Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-CUM-1216-ROTOR
+                <span>HK SKU:</span>HK-CUM-1216-ROTOR
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $36.01
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-CUM-1216-ROTOR">Request Quote →</a>
               <a href="/products/cumberland-1216-rotor/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -629,25 +666,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="cumberland">
+        <div class="product-card" data-cat="granulator" data-brand="cumberland">
           
-          <div class="card-img-container">
-            <img src="/images/products/cumberland-1216-bed/1.webp" alt="Cumberland® Compatible Model 1216 Bed Knife">
-          </div>
+          <a class="card-img-container" href="/products/cumberland-1216-bed/">
+            <img loading="lazy" src="/images/products/cumberland-1216-bed/1.webp" alt="Cumberland® Compatible Model 1216 Bed Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/cumberland-1216-bed/" class="card-title">Cumberland® Compatible Model 1216 Bed Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-CUM-1216-BED
+                <span>HK SKU:</span>HK-CUM-1216-BED
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $31.35
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-CUM-1216-BED">Request Quote →</a>
               <a href="/products/cumberland-1216-bed/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -656,25 +690,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="cumberland">
+        <div class="product-card" data-cat="granulator" data-brand="cumberland">
           
-          <div class="card-img-container">
-            <img src="/images/products/cumberland-1828-rotor/1.webp" alt="Cumberland® Compatible Model 1828 Rotor Knife">
-          </div>
+          <a class="card-img-container" href="/products/cumberland-1828-rotor/">
+            <img loading="lazy" src="/images/products/cumberland-1828-rotor/1.webp" alt="Cumberland® Compatible Model 1828 Rotor Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/cumberland-1828-rotor/" class="card-title">Cumberland® Compatible Model 1828 Rotor Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-CUM-1828-ROTOR
+                <span>HK SKU:</span>HK-CUM-1828-ROTOR
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $51.00
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-CUM-1828-ROTOR">Request Quote →</a>
               <a href="/products/cumberland-1828-rotor/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -683,25 +714,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="cumberland">
+        <div class="product-card" data-cat="granulator" data-brand="cumberland">
           
-          <div class="card-img-container">
-            <img src="/images/products/cumberland-1828-bed/1.webp" alt="Cumberland® Compatible Model 1828 Bed Knife">
-          </div>
+          <a class="card-img-container" href="/products/cumberland-1828-bed/">
+            <img loading="lazy" src="/images/products/cumberland-1828-bed/1.webp" alt="Cumberland® Compatible Model 1828 Bed Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/cumberland-1828-bed/" class="card-title">Cumberland® Compatible Model 1828 Bed Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-CUM-1828-BED
+                <span>HK SKU:</span>HK-CUM-1828-BED
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $45.67
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-CUM-1828-BED">Request Quote →</a>
               <a href="/products/cumberland-1828-bed/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -710,25 +738,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="cumberland">
+        <div class="product-card" data-cat="granulator" data-brand="cumberland">
           
-          <div class="card-img-container">
-            <img src="/images/products/cumberland-50b-rotor/1.webp" alt="Cumberland® Compatible Model 50B Rotor Knife">
-          </div>
+          <a class="card-img-container" href="/products/cumberland-50b-rotor/">
+            <img loading="lazy" src="/images/products/cumberland-50b-rotor/1.webp" alt="Cumberland® Compatible Model 50B Rotor Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/cumberland-50b-rotor/" class="card-title">Cumberland® Compatible Model 50B Rotor Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-CUM-50B-ROTOR
+                <span>HK SKU:</span>HK-CUM-50B-ROTOR
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $41.61
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-CUM-50B-ROTOR">Request Quote →</a>
               <a href="/products/cumberland-50b-rotor/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -737,25 +762,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="cumberland">
+        <div class="product-card" data-cat="granulator" data-brand="cumberland">
           
-          <div class="card-img-container">
-            <img src="/images/products/cumberland-50b-bed/1.webp" alt="Cumberland® Compatible Model 50B Bed Knife">
-          </div>
+          <a class="card-img-container" href="/products/cumberland-50b-bed/">
+            <img loading="lazy" src="/images/products/cumberland-50b-bed/1.webp" alt="Cumberland® Compatible Model 50B Bed Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/cumberland-50b-bed/" class="card-title">Cumberland® Compatible Model 50B Bed Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-CUM-50B-BED
+                <span>HK SKU:</span>HK-CUM-50B-BED
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $47.73
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-CUM-50B-BED">Request Quote →</a>
               <a href="/products/cumberland-50b-bed/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -764,25 +786,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="cumberland">
+        <div class="product-card" data-cat="granulator" data-brand="cumberland">
           
-          <div class="card-img-container">
-            <img src="/images/products/cumberland-56u-rotor-left/1.webp" alt="Cumberland® Compatible Model 56U Left Hand Rotor Knife">
-          </div>
+          <a class="card-img-container" href="/products/cumberland-56u-rotor-left/">
+            <img loading="lazy" src="/images/products/cumberland-56u-rotor-left/1.webp" alt="Cumberland® Compatible Model 56U Left Hand Rotor Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/cumberland-56u-rotor-left/" class="card-title">Cumberland® Compatible Model 56U Left Hand Rotor Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-CUM-56U-ROTOR-L
+                <span>HK SKU:</span>HK-CUM-56U-ROTOR-L
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $52.27
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-CUM-56U-ROTOR-L">Request Quote →</a>
               <a href="/products/cumberland-56u-rotor-left/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -791,25 +810,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="cumberland">
+        <div class="product-card" data-cat="granulator" data-brand="cumberland">
           
-          <div class="card-img-container">
-            <img src="/images/products/cumberland-56u-rotor-right/1.webp" alt="Cumberland® Compatible Model 56U Right Hand Rotor Knife">
-          </div>
+          <a class="card-img-container" href="/products/cumberland-56u-rotor-right/">
+            <img loading="lazy" src="/images/products/cumberland-56u-rotor-right/1.webp" alt="Cumberland® Compatible Model 56U Right Hand Rotor Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/cumberland-56u-rotor-right/" class="card-title">Cumberland® Compatible Model 56U Right Hand Rotor Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-CUM-56U-ROTOR-R
+                <span>HK SKU:</span>HK-CUM-56U-ROTOR-R
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $52.27
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-CUM-56U-ROTOR-R">Request Quote →</a>
               <a href="/products/cumberland-56u-rotor-right/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -818,25 +834,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="cumberland">
+        <div class="product-card" data-cat="granulator" data-brand="cumberland">
           
-          <div class="card-img-container">
-            <img src="/images/products/cumberland-56u-bed/1.webp" alt="Cumberland® Compatible Model 56U Bed Knife">
-          </div>
+          <a class="card-img-container" href="/products/cumberland-56u-bed/">
+            <img loading="lazy" src="/images/products/cumberland-56u-bed/1.webp" alt="Cumberland® Compatible Model 56U Bed Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/cumberland-56u-bed/" class="card-title">Cumberland® Compatible Model 56U Bed Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-CUM-56U-BED
+                <span>HK SKU:</span>HK-CUM-56U-BED
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $50.66
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-CUM-56U-BED">Request Quote →</a>
               <a href="/products/cumberland-56u-bed/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -845,25 +858,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="cumberland">
+        <div class="product-card" data-cat="granulator" data-brand="cumberland">
           
-          <div class="card-img-container">
-            <img src="/images/products/cumberland-x1400-rotor-left/1.webp" alt="Cumberland® Compatible Model X1400 Left Hand Rotor Knife">
-          </div>
+          <a class="card-img-container" href="/products/cumberland-x1400-rotor-left/">
+            <img loading="lazy" src="/images/products/cumberland-x1400-rotor-left/1.webp" alt="Cumberland® Compatible Model X1400 Left Hand Rotor Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/cumberland-x1400-rotor-left/" class="card-title">Cumberland® Compatible Model X1400 Left Hand Rotor Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-CUM-X1400-ROTOR-L
+                <span>HK SKU:</span>HK-CUM-X1400-ROTOR-L
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $45.75
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-CUM-X1400-ROTOR-L">Request Quote →</a>
               <a href="/products/cumberland-x1400-rotor-left/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -872,25 +882,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="cumberland">
+        <div class="product-card" data-cat="granulator" data-brand="cumberland">
           
-          <div class="card-img-container">
-            <img src="/images/products/cumberland-x1400-rotor-right/1.webp" alt="Cumberland® Compatible Model X1400 Right Hand Rotor Knife">
-          </div>
+          <a class="card-img-container" href="/products/cumberland-x1400-rotor-right/">
+            <img loading="lazy" src="/images/products/cumberland-x1400-rotor-right/1.webp" alt="Cumberland® Compatible Model X1400 Right Hand Rotor Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/cumberland-x1400-rotor-right/" class="card-title">Cumberland® Compatible Model X1400 Right Hand Rotor Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-CUM-X1400-ROTOR-R
+                <span>HK SKU:</span>HK-CUM-X1400-ROTOR-R
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $45.75
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-CUM-X1400-ROTOR-R">Request Quote →</a>
               <a href="/products/cumberland-x1400-rotor-right/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -899,25 +906,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="cumberland">
+        <div class="product-card" data-cat="granulator" data-brand="cumberland">
           
-          <div class="card-img-container">
-            <img src="/images/products/cumberland-x1400-bed/1.webp" alt="Cumberland® Compatible Model X1400 Bed Knife">
-          </div>
+          <a class="card-img-container" href="/products/cumberland-x1400-bed/">
+            <img loading="lazy" src="/images/products/cumberland-x1400-bed/1.webp" alt="Cumberland® Compatible Model X1400 Bed Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/cumberland-x1400-bed/" class="card-title">Cumberland® Compatible Model X1400 Bed Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-CUM-X1400-BED
+                <span>HK SKU:</span>HK-CUM-X1400-BED
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $42.00
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-CUM-X1400-BED">Request Quote →</a>
               <a href="/products/cumberland-x1400-bed/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -926,25 +930,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="nelmor">
+        <div class="product-card" data-cat="granulator" data-brand="nelmor">
           
-          <div class="card-img-container">
-            <img src="/images/products/nelmor-g1012m1-rotor/1.webp" alt="Nelmor® Compatible Model G1012M1 Rotor Knife">
-          </div>
+          <a class="card-img-container" href="/products/nelmor-g1012m1-rotor/">
+            <img loading="lazy" src="/images/products/nelmor-g1012m1-rotor/1.webp" alt="Nelmor® Compatible Model G1012M1 Rotor Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/nelmor-g1012m1-rotor/" class="card-title">Nelmor® Compatible Model G1012M1 Rotor Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-NEL-G1012M1-ROTOR
+                <span>HK SKU:</span>HK-NEL-G1012M1-ROTOR
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $23.58
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-NEL-G1012M1-ROTOR">Request Quote →</a>
               <a href="/products/nelmor-g1012m1-rotor/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -953,25 +954,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="nelmor">
+        <div class="product-card" data-cat="granulator" data-brand="nelmor">
           
-          <div class="card-img-container">
-            <img src="/images/products/nelmor-g1012m1-bed/1.webp" alt="Nelmor® Compatible Model G1012M1 Bed Knife">
-          </div>
+          <a class="card-img-container" href="/products/nelmor-g1012m1-bed/">
+            <img loading="lazy" src="/images/products/nelmor-g1012m1-bed/1.webp" alt="Nelmor® Compatible Model G1012M1 Bed Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/nelmor-g1012m1-bed/" class="card-title">Nelmor® Compatible Model G1012M1 Bed Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-NEL-G1012M1-BED
+                <span>HK SKU:</span>HK-NEL-G1012M1-BED
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $22.07
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-NEL-G1012M1-BED">Request Quote →</a>
               <a href="/products/nelmor-g1012m1-bed/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -980,25 +978,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="nelmor">
+        <div class="product-card" data-cat="granulator" data-brand="nelmor">
           
-          <div class="card-img-container">
-            <img src="/images/products/nelmor-g1215m1-rotor/1.webp" alt="Nelmor® Compatible Model G1215M1 Rotor Knife">
-          </div>
+          <a class="card-img-container" href="/products/nelmor-g1215m1-rotor/">
+            <img loading="lazy" src="/images/products/nelmor-g1215m1-rotor/1.webp" alt="Nelmor® Compatible Model G1215M1 Rotor Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/nelmor-g1215m1-rotor/" class="card-title">Nelmor® Compatible Model G1215M1 Rotor Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-NEL-G1215M1-ROTOR
+                <span>HK SKU:</span>HK-NEL-G1215M1-ROTOR
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $32.02
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-NEL-G1215M1-ROTOR">Request Quote →</a>
               <a href="/products/nelmor-g1215m1-rotor/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1007,25 +1002,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="nelmor">
+        <div class="product-card" data-cat="granulator" data-brand="nelmor">
           
-          <div class="card-img-container">
-            <img src="/images/products/nelmor-g1215m1-bed/1.webp" alt="Nelmor® Compatible Model G1215M1 Bed Knife">
-          </div>
+          <a class="card-img-container" href="/products/nelmor-g1215m1-bed/">
+            <img loading="lazy" src="/images/products/nelmor-g1215m1-bed/1.webp" alt="Nelmor® Compatible Model G1215M1 Bed Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/nelmor-g1215m1-bed/" class="card-title">Nelmor® Compatible Model G1215M1 Bed Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-NEL-G1215M1-BED
+                <span>HK SKU:</span>HK-NEL-G1215M1-BED
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $25.94
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-NEL-G1215M1-BED">Request Quote →</a>
               <a href="/products/nelmor-g1215m1-bed/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1034,25 +1026,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="rapid">
+        <div class="product-card" data-cat="granulator" data-brand="rapid">
           
-          <div class="card-img-container">
-            <img src="/images/products/rapid-cdm2442-rotor/1.webp" alt="Rapid® Compatible Model CDM2442 Rotor Knife">
-          </div>
+          <a class="card-img-container" href="/products/rapid-cdm2442-rotor/">
+            <img loading="lazy" src="/images/products/rapid-cdm2442-rotor/1.webp" alt="Rapid® Compatible Model CDM2442 Rotor Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/rapid-cdm2442-rotor/" class="card-title">Rapid® Compatible Model CDM2442 Rotor Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-RAPID-CDM2442-ROTOR
+                <span>HK SKU:</span>HK-RAPID-CDM2442-ROTOR
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $51.60
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-RAPID-CDM2442-ROTOR">Request Quote →</a>
               <a href="/products/rapid-cdm2442-rotor/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1061,25 +1050,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="rapid">
+        <div class="product-card" data-cat="granulator" data-brand="rapid">
           
-          <div class="card-img-container">
-            <img src="/images/products/rapid-cdm2442-bed/1.webp" alt="Rapid® Compatible Model CDM2442 Bed Knife">
-          </div>
+          <a class="card-img-container" href="/products/rapid-cdm2442-bed/">
+            <img loading="lazy" src="/images/products/rapid-cdm2442-bed/1.webp" alt="Rapid® Compatible Model CDM2442 Bed Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/rapid-cdm2442-bed/" class="card-title">Rapid® Compatible Model CDM2442 Bed Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-RAPID-CDM2442-BED
+                <span>HK SKU:</span>HK-RAPID-CDM2442-BED
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $90.25
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-RAPID-CDM2442-BED">Request Quote →</a>
               <a href="/products/rapid-cdm2442-bed/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1088,25 +1074,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="rapid">
+        <div class="product-card" data-cat="granulator" data-brand="rapid">
           
-          <div class="card-img-container">
-            <img src="/images/products/rapid-cdh2442-rotor/1.webp" alt="Rapid® Compatible Model CDH2442 Rotor Knife">
-          </div>
+          <a class="card-img-container" href="/products/rapid-cdh2442-rotor/">
+            <img loading="lazy" src="/images/products/rapid-cdh2442-rotor/1.webp" alt="Rapid® Compatible Model CDH2442 Rotor Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/rapid-cdh2442-rotor/" class="card-title">Rapid® Compatible Model CDH2442 Rotor Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-RAPID-CDH2442-ROTOR
+                <span>HK SKU:</span>HK-RAPID-CDH2442-ROTOR
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $30.02
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-RAPID-CDH2442-ROTOR">Request Quote →</a>
               <a href="/products/rapid-cdh2442-rotor/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1115,25 +1098,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="rapid">
+        <div class="product-card" data-cat="granulator" data-brand="rapid">
           
-          <div class="card-img-container">
-            <img src="/images/products/rapid-cdh2442-bed/1.webp" alt="Rapid® Compatible Model CDH 2442 Bed Knife">
-          </div>
+          <a class="card-img-container" href="/products/rapid-cdh2442-bed/">
+            <img loading="lazy" src="/images/products/rapid-cdh2442-bed/1.webp" alt="Rapid® Compatible Model CDH 2442 Bed Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/rapid-cdh2442-bed/" class="card-title">Rapid® Compatible Model CDH 2442 Bed Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-RAPID-CDH2442-BED
+                <span>HK SKU:</span>HK-RAPID-CDH2442-BED
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $90.25
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-RAPID-CDH2442-BED">Request Quote →</a>
               <a href="/products/rapid-cdh2442-bed/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1142,25 +1122,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="rapid">
+        <div class="product-card" data-cat="granulator" data-brand="rapid">
           
-          <div class="card-img-container">
-            <img src="/images/products/rapid-2036-rotor/1.webp" alt="Rapid® Compatible Model 2036 Rotor Knife">
-          </div>
+          <a class="card-img-container" href="/products/rapid-2036-rotor/">
+            <img loading="lazy" src="/images/products/rapid-2036-rotor/1.webp" alt="Rapid® Compatible Model 2036 Rotor Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/rapid-2036-rotor/" class="card-title">Rapid® Compatible Model 2036 Rotor Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-RAPID-2036-ROTOR
+                <span>HK SKU:</span>HK-RAPID-2036-ROTOR
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $25.55
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-RAPID-2036-ROTOR">Request Quote →</a>
               <a href="/products/rapid-2036-rotor/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1169,25 +1146,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="rapid">
+        <div class="product-card" data-cat="granulator" data-brand="rapid">
           
-          <div class="card-img-container">
-            <img src="/images/products/rapid-2036-bed/1.webp" alt="Rapid® Compatible Model 2036 Bed Knife">
-          </div>
+          <a class="card-img-container" href="/products/rapid-2036-bed/">
+            <img loading="lazy" src="/images/products/rapid-2036-bed/1.webp" alt="Rapid® Compatible Model 2036 Bed Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/rapid-2036-bed/" class="card-title">Rapid® Compatible Model 2036 Bed Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-RAPID-2036-BED
+                <span>HK SKU:</span>HK-RAPID-2036-BED
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $25.38
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-RAPID-2036-BED">Request Quote →</a>
               <a href="/products/rapid-2036-bed/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1196,25 +1170,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="conair">
+        <div class="product-card" data-cat="granulator" data-brand="conair">
           
-          <div class="card-img-container">
-            <img src="/images/products/conair-hg1412-rotor/1.webp" alt="Conair® Compatible Model HG1412 Rotor Knife">
-          </div>
+          <a class="card-img-container" href="/products/conair-hg1412-rotor/">
+            <img loading="lazy" src="/images/products/conair-hg1412-rotor/1.webp" alt="Conair® Compatible Model HG1412 Rotor Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/conair-hg1412-rotor/" class="card-title">Conair® Compatible Model HG1412 Rotor Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-CONAIR-HG1412-ROTOR
+                <span>HK SKU:</span>HK-CONAIR-HG1412-ROTOR
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $35.04
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-CONAIR-HG1412-ROTOR">Request Quote →</a>
               <a href="/products/conair-hg1412-rotor/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1223,25 +1194,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="conair">
+        <div class="product-card" data-cat="granulator" data-brand="conair">
           
-          <div class="card-img-container">
-            <img src="/images/products/conair-hg1412-bed/1.webp" alt="Conair® Compatible Model HG1412 Bed Knife">
-          </div>
+          <a class="card-img-container" href="/products/conair-hg1412-bed/">
+            <img loading="lazy" src="/images/products/conair-hg1412-bed/1.webp" alt="Conair® Compatible Model HG1412 Bed Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/conair-hg1412-bed/" class="card-title">Conair® Compatible Model HG1412 Bed Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-CONAIR-HG1412-BED
+                <span>HK SKU:</span>HK-CONAIR-HG1412-BED
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $27.15
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-CONAIR-HG1412-BED">Request Quote →</a>
               <a href="/products/conair-hg1412-bed/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1250,25 +1218,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="conair">
+        <div class="product-card" data-cat="granulator" data-brand="conair">
           
-          <div class="card-img-container">
-            <img src="/images/products/conair-tf1220-rotor/1.webp" alt="Conair® Compatible Model TF1220 Rotor Knife">
-          </div>
+          <a class="card-img-container" href="/products/conair-tf1220-rotor/">
+            <img loading="lazy" src="/images/products/conair-tf1220-rotor/1.webp" alt="Conair® Compatible Model TF1220 Rotor Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/conair-tf1220-rotor/" class="card-title">Conair® Compatible Model TF1220 Rotor Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-CONAIR-TF1220-ROTOR
+                <span>HK SKU:</span>HK-CONAIR-TF1220-ROTOR
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $42.85
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-CONAIR-TF1220-ROTOR">Request Quote →</a>
               <a href="/products/conair-tf1220-rotor/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1277,25 +1242,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="conair">
+        <div class="product-card" data-cat="granulator" data-brand="conair">
           
-          <div class="card-img-container">
-            <img src="/images/products/conair-tf1220-bed/1.webp" alt="Conair® Compatible Model TF1220 Bed Knife">
-          </div>
+          <a class="card-img-container" href="/products/conair-tf1220-bed/">
+            <img loading="lazy" src="/images/products/conair-tf1220-bed/1.webp" alt="Conair® Compatible Model TF1220 Bed Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/conair-tf1220-bed/" class="card-title">Conair® Compatible Model TF1220 Bed Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-CONAIR-TF1220-BED
+                <span>HK SKU:</span>HK-CONAIR-TF1220-BED
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $35.04
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-CONAIR-TF1220-BED">Request Quote →</a>
               <a href="/products/conair-tf1220-bed/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1304,25 +1266,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="ball-jewell">
+        <div class="product-card" data-cat="granulator" data-brand="ball-jewell">
           
-          <div class="card-img-container">
-            <img src="/images/products/ball-jewell-mvp818-rotor/1.webp" alt="Ball &amp; Jewell® Compatible Model MVP818 Rotor Knife">
-          </div>
+          <a class="card-img-container" href="/products/ball-jewell-mvp818-rotor/">
+            <img loading="lazy" src="/images/products/ball-jewell-mvp818-rotor/1.webp" alt="Ball &amp; Jewell® Compatible Model MVP818 Rotor Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/ball-jewell-mvp818-rotor/" class="card-title">Ball &amp; Jewell® Compatible Model MVP818 Rotor Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-BJ-MVP818-ROTOR
+                <span>HK SKU:</span>HK-BJ-MVP818-ROTOR
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $27.01
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-BJ-MVP818-ROTOR">Request Quote →</a>
               <a href="/products/ball-jewell-mvp818-rotor/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1331,25 +1290,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="ball-jewell">
+        <div class="product-card" data-cat="granulator" data-brand="ball-jewell">
           
-          <div class="card-img-container">
-            <img src="/images/products/ball-jewell-mvp818-bed/1.webp" alt="Ball &amp; Jewell® Compatible Model MVP818 Bed Knife">
-          </div>
+          <a class="card-img-container" href="/products/ball-jewell-mvp818-bed/">
+            <img loading="lazy" src="/images/products/ball-jewell-mvp818-bed/1.webp" alt="Ball &amp; Jewell® Compatible Model MVP818 Bed Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/ball-jewell-mvp818-bed/" class="card-title">Ball &amp; Jewell® Compatible Model MVP818 Bed Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-BJ-MVP818-BED
+                <span>HK SKU:</span>HK-BJ-MVP818-BED
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $24.25
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-BJ-MVP818-BED">Request Quote →</a>
               <a href="/products/ball-jewell-mvp818-bed/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1358,25 +1314,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="ball-jewell">
+        <div class="product-card" data-cat="granulator" data-brand="ball-jewell">
           
-          <div class="card-img-container">
-            <img src="/images/products/ball-jewell-cg1620sx-rotor/1.webp" alt="Ball &amp; Jewell® Compatible Model CG1620SX Rotor Knife">
-          </div>
+          <a class="card-img-container" href="/products/ball-jewell-cg1620sx-rotor/">
+            <img loading="lazy" src="/images/products/ball-jewell-cg1620sx-rotor/1.webp" alt="Ball &amp; Jewell® Compatible Model CG1620SX Rotor Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/ball-jewell-cg1620sx-rotor/" class="card-title">Ball &amp; Jewell® Compatible Model CG1620SX Rotor Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-BJ-CG1620SX-ROTOR
+                <span>HK SKU:</span>HK-BJ-CG1620SX-ROTOR
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $50.84
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-BJ-CG1620SX-ROTOR">Request Quote →</a>
               <a href="/products/ball-jewell-cg1620sx-rotor/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1385,25 +1338,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="granulator" data-brand="ball-jewell">
+        <div class="product-card" data-cat="granulator" data-brand="ball-jewell">
           
-          <div class="card-img-container">
-            <img src="/images/products/ball-jewell-cg1620sx-bed/1.webp" alt="Ball &amp; Jewell® Compatible Model CG1620SX Bed Knife">
-          </div>
+          <a class="card-img-container" href="/products/ball-jewell-cg1620sx-bed/">
+            <img loading="lazy" src="/images/products/ball-jewell-cg1620sx-bed/1.webp" alt="Ball &amp; Jewell® Compatible Model CG1620SX Bed Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/ball-jewell-cg1620sx-bed/" class="card-title">Ball &amp; Jewell® Compatible Model CG1620SX Bed Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-BJ-CG1620SX-BED
+                <span>HK SKU:</span>HK-BJ-CG1620SX-BED
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $50.38
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-BJ-CG1620SX-BED">Request Quote →</a>
               <a href="/products/ball-jewell-cg1620sx-bed/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1412,25 +1362,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="shredder" data-brand="vecoplan">
+        <div class="product-card" data-cat="shredder" data-brand="vecoplan">
           
-          <div class="card-img-container">
-            <img src="/images/products/vecoplan-40mm-crown/1.webp" alt="Vecoplan® Compatible 40mm Crown Cutter">
-          </div>
+          <a class="card-img-container" href="/products/vecoplan-40mm-crown-cutter/">
+            <img loading="lazy" src="/images/products/vecoplan-40mm-crown/1.webp" alt="Vecoplan® Compatible 40mm Crown Cutter">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/vecoplan-40mm-crown-cutter/" class="card-title">Vecoplan® Compatible 40mm Crown Cutter</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-VEC-40MM-CROWN
+                <span>HK SKU:</span>HK-VEC-40MM-CROWN
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $6.34
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-VEC-40MM-CROWN">Request Quote →</a>
               <a href="/products/vecoplan-40mm-crown-cutter/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1439,25 +1386,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="shredder" data-brand="vecoplan">
+        <div class="product-card" data-cat="shredder" data-brand="vecoplan">
           
-          <div class="card-img-container">
-            <img src="/images/products/vecoplan-60mm-crown/1.webp" alt="Vecoplan® Compatible 60mm Crown Cutter">
-          </div>
+          <a class="card-img-container" href="/products/vecoplan-60mm-crown-cutter/">
+            <img loading="lazy" src="/images/products/vecoplan-60mm-crown/1.webp" alt="Vecoplan® Compatible 60mm Crown Cutter">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/vecoplan-60mm-crown-cutter/" class="card-title">Vecoplan® Compatible 60mm Crown Cutter</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-VEC-60MM-CROWN
+                <span>HK SKU:</span>HK-VEC-60MM-CROWN
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $10.50
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-VEC-60MM-CROWN">Request Quote →</a>
               <a href="/products/vecoplan-60mm-crown-cutter/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1466,25 +1410,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="shredder" data-brand="vecoplan">
+        <div class="product-card" data-cat="shredder" data-brand="vecoplan">
           
-          <div class="card-img-container">
-            <img src="/images/products/vecoplan-40mm-concave/1.webp" alt="Vecoplan® Compatible 40mm Concave Cutter">
-          </div>
+          <a class="card-img-container" href="/products/vecoplan-40mm-concave-cutter/">
+            <img loading="lazy" src="/images/products/vecoplan-40mm-concave/1.webp" alt="Vecoplan® Compatible 40mm Concave Cutter">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/vecoplan-40mm-concave-cutter/" class="card-title">Vecoplan® Compatible 40mm Concave Cutter</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-VEC-40MM-CONCAVE
+                <span>HK SKU:</span>HK-VEC-40MM-CONCAVE
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $7.50
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-VEC-40MM-CONCAVE">Request Quote →</a>
               <a href="/products/vecoplan-40mm-concave-cutter/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1493,25 +1434,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="shredder" data-brand="vecoplan">
+        <div class="product-card" data-cat="shredder" data-brand="vecoplan">
           
-          <div class="card-img-container">
-            <img src="/images/products/vecoplan-60mm-concave/1.webp" alt="Vecoplan® Compatible 60mm Concave Cutter">
-          </div>
+          <a class="card-img-container" href="/products/vecoplan-60mm-concave-cutter/">
+            <img loading="lazy" src="/images/products/vecoplan-60mm-concave/1.webp" alt="Vecoplan® Compatible 60mm Concave Cutter">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/vecoplan-60mm-concave-cutter/" class="card-title">Vecoplan® Compatible 60mm Concave Cutter</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-VEC-60MM-CONCAVE
+                <span>HK SKU:</span>HK-VEC-60MM-CONCAVE
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $10.50
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-VEC-60MM-CONCAVE">Request Quote →</a>
               <a href="/products/vecoplan-60mm-concave-cutter/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1520,25 +1458,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="shredder" data-brand="vecoplan">
+        <div class="product-card" data-cat="shredder" data-brand="vecoplan">
           
-          <div class="card-img-container">
-            <img src="/images/products/vecoplan-rg32-counter-left/1.webp" alt="Vecoplan® Compatible Model RG32/20SWU Left Hand Counter Knife">
-          </div>
+          <a class="card-img-container" href="/products/vecoplan-rg32-counter-left/">
+            <img loading="lazy" src="/images/products/vecoplan-rg32-counter-left/1.webp" alt="Vecoplan® Compatible Model RG32/20SWU Left Hand Counter Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/vecoplan-rg32-counter-left/" class="card-title">Vecoplan® Compatible Model RG32/20SWU Left Hand Counter Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-VEC-RG32-COUNTER-L
+                <span>HK SKU:</span>HK-VEC-RG32-COUNTER-L
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $65.50
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-VEC-RG32-COUNTER-L">Request Quote →</a>
               <a href="/products/vecoplan-rg32-counter-left/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1547,25 +1482,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="shredder" data-brand="vecoplan">
+        <div class="product-card" data-cat="shredder" data-brand="vecoplan">
           
-          <div class="card-img-container">
-            <img src="/images/products/vecoplan-rg32-counter-right/1.webp" alt="Vecoplan® Compatible Model RG32/20SWU Right Hand Counter Knife">
-          </div>
+          <a class="card-img-container" href="/products/vecoplan-rg32-counter-right/">
+            <img loading="lazy" src="/images/products/vecoplan-rg32-counter-right/1.webp" alt="Vecoplan® Compatible Model RG32/20SWU Right Hand Counter Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/vecoplan-rg32-counter-right/" class="card-title">Vecoplan® Compatible Model RG32/20SWU Right Hand Counter Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-VEC-RG32-COUNTER-R
+                <span>HK SKU:</span>HK-VEC-RG32-COUNTER-R
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $65.50
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-VEC-RG32-COUNTER-R">Request Quote →</a>
               <a href="/products/vecoplan-rg32-counter-right/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1574,25 +1506,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="shredder" data-brand="weima">
+        <div class="product-card" data-cat="shredder" data-brand="weima">
           
-          <div class="card-img-container">
-            <img src="/images/products/weima-40mm-crown/1.webp" alt="Weima® Compatible 40mm Crown Cutter">
-          </div>
+          <a class="card-img-container" href="/products/weima-40mm-crown-cutter/">
+            <img loading="lazy" src="/images/products/weima-40mm-crown/1.webp" alt="Weima® Compatible 40mm Crown Cutter">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/weima-40mm-crown-cutter/" class="card-title">Weima® Compatible 40mm Crown Cutter</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-WEIMA-40MM-CROWN
+                <span>HK SKU:</span>HK-WEIMA-40MM-CROWN
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $6.95
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-WEIMA-40MM-CROWN">Request Quote →</a>
               <a href="/products/weima-40mm-crown-cutter/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1601,25 +1530,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="shredder" data-brand="weima">
+        <div class="product-card" data-cat="shredder" data-brand="weima">
           
-          <div class="card-img-container">
-            <img src="/images/products/weima-40mm-concave/1.webp" alt="Weima® Compatible 40mm Concave Cutter">
-          </div>
+          <a class="card-img-container" href="/products/weima-40mm-concave-cutter/">
+            <img loading="lazy" src="/images/products/weima-40mm-concave/1.webp" alt="Weima® Compatible 40mm Concave Cutter">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/weima-40mm-concave-cutter/" class="card-title">Weima® Compatible 40mm Concave Cutter</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-WEIMA-40MM-CONCAVE
+                <span>HK SKU:</span>HK-WEIMA-40MM-CONCAVE
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $7.14
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-WEIMA-40MM-CONCAVE">Request Quote →</a>
               <a href="/products/weima-40mm-concave-cutter/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1628,25 +1554,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="shredder" data-brand="weima">
+        <div class="product-card" data-cat="shredder" data-brand="weima">
           
-          <div class="card-img-container">
-            <img src="/images/products/weima-wlk18/1.webp" alt="Weima® Compatible Model WLK-18 Jumbo Counter Knife">
-          </div>
+          <a class="card-img-container" href="/products/weima-wlk18/">
+            <img loading="lazy" src="/images/products/weima-wlk18/1.webp" alt="Weima® Compatible Model WLK-18 Jumbo Counter Knife">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/weima-wlk18/" class="card-title">Weima® Compatible Model WLK-18 Jumbo Counter Knife</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-WEIMA-WLK18
+                <span>HK SKU:</span>HK-WEIMA-WLK18
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $120.50
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-WEIMA-WLK18">Request Quote →</a>
               <a href="/products/weima-wlk18/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1655,25 +1578,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="circular" data-brand="multivac">
+        <div class="product-card" data-cat="circular" data-brand="multivac">
           
-          <div class="card-img-container">
-            <img src="/images/products/multivac-single-bevel-79915200900/1.webp" alt="Multivac® Single Bevel Circular Packaging Knife - 79.915.2009.00">
-          </div>
+          <a class="card-img-container" href="/products/multivac-single-bevel-79915200900/">
+            <img loading="lazy" src="/images/products/multivac-single-bevel-79915200900/1.webp" alt="Multivac® Single Bevel Circular Packaging Knife - 79.915.2009.00">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/multivac-single-bevel-79915200900/" class="card-title">Multivac® Single Bevel Circular Packaging Knife - 79.915.2009.00</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-MUL-79915200900
+                <span>HK SKU:</span>HK-MUL-79915200900
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $10.05
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-MUL-79915200900">Request Quote →</a>
               <a href="/products/multivac-single-bevel-79915200900/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1682,25 +1602,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="circular" data-brand="multivac">
+        <div class="product-card" data-cat="circular" data-brand="multivac">
           
-          <div class="card-img-container">
-            <img src="/images/products/multivac-double-bevel-79915200947/1.webp" alt="Multivac® Double Bevel Circular Packaging Knife - 79.915.2009.47">
-          </div>
+          <a class="card-img-container" href="/products/multivac-double-bevel-79915200947/">
+            <img loading="lazy" src="/images/products/multivac-double-bevel-79915200947/1.webp" alt="Multivac® Double Bevel Circular Packaging Knife - 79.915.2009.47">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/multivac-double-bevel-79915200947/" class="card-title">Multivac® Double Bevel Circular Packaging Knife - 79.915.2009.47</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-MUL-79915200947
+                <span>HK SKU:</span>HK-MUL-79915200947
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $10.50
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-MUL-79915200947">Request Quote →</a>
               <a href="/products/multivac-double-bevel-79915200947/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1709,25 +1626,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="circular" data-brand="tidland">
+        <div class="product-card" data-cat="circular" data-brand="tidland">
           
-          <div class="card-img-container">
-            <img src="/images/products/tidland-class-i-flat-slitter/1.webp" alt="Maxcess Tidland® Compatible Class I Flat Slitter, Double Bevel, 10/Box">
-          </div>
+          <a class="card-img-container" href="/products/tidland-class-i-flat-slitter/">
+            <img loading="lazy" src="/images/products/tidland-class-i-flat-slitter/1.webp" alt="Maxcess Tidland® Compatible Class I Flat Slitter, Double Bevel, 10/Box">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/tidland-class-i-flat-slitter/" class="card-title">Maxcess Tidland® Compatible Class I Flat Slitter, Double Bevel, 10/Box</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-TID-CLASS-I-FLAT
+                <span>HK SKU:</span>HK-TID-CLASS-I-FLAT
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $30.98
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-TID-CLASS-I-FLAT">Request Quote →</a>
               <a href="/products/tidland-class-i-flat-slitter/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1736,25 +1650,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="circular" data-brand="tidland">
+        <div class="product-card" data-cat="circular" data-brand="tidland">
           
-          <div class="card-img-container">
-            <img src="/images/products/tidland-class-i-dish-slitter/1.webp" alt="Maxcess Tidland® Compatible Class I Dish, Single Bevel 60° - Steel, 10/Box">
-          </div>
+          <a class="card-img-container" href="/products/tidland-class-i-dish-slitter/">
+            <img loading="lazy" src="/images/products/tidland-class-i-dish-slitter/1.webp" alt="Maxcess Tidland® Compatible Class I Dish, Single Bevel 60° - Steel, 10/Box">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/tidland-class-i-dish-slitter/" class="card-title">Maxcess Tidland® Compatible Class I Dish, Single Bevel 60° - Steel, 10/Box</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-TID-CLASS-I-DISH
+                <span>HK SKU:</span>HK-TID-CLASS-I-DISH
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $50.52
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-TID-CLASS-I-DISH">Request Quote →</a>
               <a href="/products/tidland-class-i-dish-slitter/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1763,25 +1674,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="circular" data-brand="tidland">
+        <div class="product-card" data-cat="circular" data-brand="tidland">
           
-          <div class="card-img-container">
-            <img src="/images/products/tidland-class-ii-dish-slitter-5box/1.webp" alt="Maxcess Tidland® Compatible Class II 5.906 x 3.152 x 0.098 Dish Slitter - D2 Steel, 5/Box">
-          </div>
+          <a class="card-img-container" href="/products/tidland-class-ii-dish-slitter-5box/">
+            <img loading="lazy" src="/images/products/tidland-class-ii-dish-slitter-5box/1.webp" alt="Maxcess Tidland® Compatible Class II 5.906 x 3.152 x 0.098 Dish Slitter - D2 Steel, 5/Box">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/tidland-class-ii-dish-slitter-5box/" class="card-title">Maxcess Tidland® Compatible Class II 5.906 x 3.152 x 0.098 Dish Slitter - D2 Steel, 5/Box</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-TID-CLASS-II-DISH-5
+                <span>HK SKU:</span>HK-TID-CLASS-II-DISH-5
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $40.86
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-TID-CLASS-II-DISH-5">Request Quote →</a>
               <a href="/products/tidland-class-ii-dish-slitter-5box/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1790,25 +1698,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="circular" data-brand="tidland">
+        <div class="product-card" data-cat="circular" data-brand="tidland">
           
-          <div class="card-img-container">
-            <img src="/images/products/tidland-class-ii-shear-slitter-10box/1.webp" alt="Maxcess Tidland® Compatible Class II Shear Slitter Blade - D2 Steel, 10/Box">
-          </div>
+          <a class="card-img-container" href="/products/tidland-class-ii-shear-slitter-10box/">
+            <img loading="lazy" src="/images/products/tidland-class-ii-shear-slitter-10box/1.webp" alt="Maxcess Tidland® Compatible Class II Shear Slitter Blade - D2 Steel, 10/Box">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/tidland-class-ii-shear-slitter-10box/" class="card-title">Maxcess Tidland® Compatible Class II Shear Slitter Blade - D2 Steel, 10/Box</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-TID-CLASS-II-SHEAR-10
+                <span>HK SKU:</span>HK-TID-CLASS-II-SHEAR-10
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $120.50
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-TID-CLASS-II-SHEAR-10">Request Quote →</a>
               <a href="/products/tidland-class-ii-shear-slitter-10box/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1817,25 +1722,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="circular" data-brand="tidland">
+        <div class="product-card" data-cat="circular" data-brand="tidland">
           
-          <div class="card-img-container">
-            <img src="/images/products/tidland-class-iii-dish-slitter-d2/1.webp" alt="Maxcess Tidland® Compatible Class III Dish Shear Slitter Blade - D2">
-          </div>
+          <a class="card-img-container" href="/products/tidland-class-iii-dish-slitter-d2/">
+            <img loading="lazy" src="/images/products/tidland-class-iii-dish-slitter-d2/1.webp" alt="Maxcess Tidland® Compatible Class III Dish Shear Slitter Blade - D2">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/tidland-class-iii-dish-slitter-d2/" class="card-title">Maxcess Tidland® Compatible Class III Dish Shear Slitter Blade - D2</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-TID-CLASS-III-DISH-D2
+                <span>HK SKU:</span>HK-TID-CLASS-III-DISH-D2
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $30.71
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-TID-CLASS-III-DISH-D2">Request Quote →</a>
               <a href="/products/tidland-class-iii-dish-slitter-d2/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1844,25 +1746,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="circular" data-brand="tidland">
+        <div class="product-card" data-cat="circular" data-brand="tidland">
           
-          <div class="card-img-container">
-            <img src="/images/products/tidland-class-iii-flat-slitter-m2/1.webp" alt="Maxcess Tidland® Compatible Class III Flat Shear Slitter Blade - M2, 10/Box">
-          </div>
+          <a class="card-img-container" href="/products/tidland-class-iii-flat-slitter-m2/">
+            <img loading="lazy" src="/images/products/tidland-class-iii-flat-slitter-m2/1.webp" alt="Maxcess Tidland® Compatible Class III Flat Shear Slitter Blade - M2, 10/Box">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/tidland-class-iii-flat-slitter-m2/" class="card-title">Maxcess Tidland® Compatible Class III Flat Shear Slitter Blade - M2, 10/Box</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-TID-CLASS-III-FLAT-M2
+                <span>HK SKU:</span>HK-TID-CLASS-III-FLAT-M2
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $450.90
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-TID-CLASS-III-FLAT-M2">Request Quote →</a>
               <a href="/products/tidland-class-iii-flat-slitter-m2/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1871,25 +1770,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="circular" data-brand="dusenbery">
+        <div class="product-card" data-cat="circular" data-brand="dusenbery">
           
-          <div class="card-img-container">
-            <img src="/images/products/dusenbery-circular-slitter/1.webp" alt="Dusenbery® Circular Slitter">
-          </div>
+          <a class="card-img-container" href="/products/dusenbery-circular-slitter/">
+            <img loading="lazy" src="/images/products/dusenbery-circular-slitter/1.webp" alt="Dusenbery® Circular Slitter">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/dusenbery-circular-slitter/" class="card-title">Dusenbery® Circular Slitter</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-DUS-CIRCULAR-SLITTER
+                <span>HK SKU:</span>HK-DUS-CIRCULAR-SLITTER
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $10.68
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-DUS-CIRCULAR-SLITTER">Request Quote →</a>
               <a href="/products/dusenbery-circular-slitter/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1898,25 +1794,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="circular" data-brand="dusenbery">
+        <div class="product-card" data-cat="circular" data-brand="dusenbery">
           
-          <div class="card-img-container">
-            <img src="/images/products/dusenbery-dish-slitter-10box/1.webp" alt="Dusenbery Style 4.158 x 3.192 x 0.049 Dish Slitter - 52100 Steel, 10/Box">
-          </div>
+          <a class="card-img-container" href="/products/dusenbery-dish-slitter-10box/">
+            <img loading="lazy" src="/images/products/dusenbery-dish-slitter-10box/1.webp" alt="Dusenbery Style 4.158 x 3.192 x 0.049 Dish Slitter - 52100 Steel, 10/Box">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/dusenbery-dish-slitter-10box/" class="card-title">Dusenbery Style 4.158 x 3.192 x 0.049 Dish Slitter - 52100 Steel, 10/Box</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-DUS-DISH-SLITTER-10
+                <span>HK SKU:</span>HK-DUS-DISH-SLITTER-10
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $30.51
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-DUS-DISH-SLITTER-10">Request Quote →</a>
               <a href="/products/dusenbery-dish-slitter-10box/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -1925,25 +1818,22 @@ html, body {
       
         
         
-        <div class="product-card hidden" data-cat="corrugated" data-brand="other">
+        <div class="product-card" data-cat="corrugated" data-brand="other">
           
-          <div class="card-img-container">
-            <img src="/images/categories/cat-4.webp" alt="Custom Manufactured Corrugated Knives">
-          </div>
+          <a class="card-img-container" href="/products/custom-corrugated-knives/">
+            <img loading="lazy" src="/images/categories/cat-4.webp" alt="Custom Manufactured Corrugated Knives">
+          </a>
           
           <div class="card-content-wrapper">
             <div class="card-top-section">
               <a href="/products/custom-corrugated-knives/" class="card-title">Custom Manufactured Corrugated Knives</a>
               <div class="card-part-no">
-                <span>Part #:</span>HK-CORR-CUSTOM
+                <span>HK SKU:</span>HK-CORR-CUSTOM
               </div>
             </div>
 
             <div class="card-bottom-row">
-              <!-- <div class="card-price">
-                <span class="price-currency">USD</span>
-                $Quote
-              </div> -->
+              <a class="quick-quote" href="/contact/?inquiry=HK-CORR-CUSTOM">Request Quote →</a>
               <a href="/products/custom-corrugated-knives/" class="card-btn">View Details</a>
             </div>
           </div>
@@ -2021,16 +1911,17 @@ document.addEventListener('DOMContentLoaded', function(){
   var p = new URLSearchParams(window.location.search);
   var c = p.get('cat') || 'all'; 
   
-  currentSearch = (p.get('q') || '').toLowerCase().trim(); 
+  currentSearch = (p.get('q') || '').trim().slice(0,100); 
   
-  filterCat(c); 
+  document.querySelector('.header-search-input').value = p.get('q') || '';
+  filterCat(Object.hasOwn(catMap,c) ? c : 'all'); 
 });
 
 function filterCat(c, e) {
   currentCat = c;
   currentBrand = 'all'; 
   
-  if(e) { currentSearch = ''; } 
+  if(e) { currentSearch = ''; document.querySelector('.header-search-input').value = ''; } 
 
   if(e) {
     updateActive('cat-filters', e);
@@ -2068,7 +1959,7 @@ function filterCat(c, e) {
 
 function filterBrand(b, e) {
   currentBrand = b;
-  if(e) { currentSearch = ''; }
+  if(e) { currentSearch = ''; document.querySelector('.header-search-input').value = ''; }
   
   var allBrandLinks = document.querySelectorAll('.brand-nav a');
   for(var i=0; i<allBrandLinks.length; i++){
@@ -2080,6 +1971,7 @@ function filterBrand(b, e) {
   updateHeader(); 
 }
 
+function normalize(text) { return text.toLowerCase().replace(/[^a-z0-9]/g, ''); }
 function applyFilters() {
   var cards = document.getElementsByClassName("product-card");
   filteredCards = []; 
@@ -2089,15 +1981,16 @@ function applyFilters() {
     var cc = card.getAttribute("data-cat");
     var cb = card.getAttribute("data-brand");
     
-    var title = card.querySelector('.card-title').innerText.toLowerCase();
-    var sku = card.querySelector('.card-part-no').innerText.toLowerCase();
+    var title = card.querySelector('.card-title').textContent;
+    var sku = card.querySelector('.card-part-no').textContent;
     
     var matchCat = (currentCat == 'all' || cc == currentCat);
     var matchBrand = (currentBrand == 'all' || cb == currentBrand);
     var matchSearch = true;
 
     if (currentSearch !== '') {
-      matchSearch = title.includes(currentSearch) || sku.includes(currentSearch);
+      var text = normalize([title,sku,catMap[cc],cb].join(' '));
+      matchSearch = !!normalize(currentSearch) && currentSearch.split(/\s+/).every(word => text.includes(normalize(word)));
     }
     
     if(matchCat && matchBrand && matchSearch) {
@@ -2182,9 +2075,12 @@ function updateHeader() {
   var t = document.getElementById('dynamic-title');
   var d = document.getElementById('dynamic-desc');
   
+  var fallback = document.getElementById('unlisted');
+  fallback.href = currentSearch ? '/contact/?q=' + encodeURIComponent(currentSearch) : '/contact/?cat='+encodeURIComponent(currentCat);
+  fallback.textContent = currentSearch ? 'Request a quote for this search' : 'Request a custom quote';
   if (currentSearch) {
       t.innerText = 'Search Results for "' + currentSearch + '"';
-      d.innerText = 'Found ' + filteredCards.length + ' matching product(s).';
+      d.innerText = filteredCards.length ? filteredCards.length + ' matching product(s).' : 'No matching listing. Send your machine model or a drawing for a custom quote.';
       return; 
   }
 
@@ -2194,6 +2090,7 @@ function updateHeader() {
     if(link) bText = link.innerText; 
   }
 
+  updateBreadcrumb(currentCat);
   var cText = catMap[currentCat] || '';
   
   /* SEO 优化：确保默认界面的 H1 是带有核心关键词的 */
@@ -2547,6 +2444,7 @@ function updateActive(containerId, element) {
 
 
 
+    
   </div>
 </body>
 </html>

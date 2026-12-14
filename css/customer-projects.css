@@ -97,3 +97,30 @@ body:has(.customer-page) #sidebar { display: none; }
   .customer-project-cta h2 { font-size: 27px; }
   .customer-project-cta .customer-red-button { margin-top: 22px; }
 }
+.customer-project-section {scroll-margin-top:125px}
+.customer-project-card-image img[src$="/knives.webp"],.project-slotted .customer-project-hero-image img,.orient-original {transform:rotate(180deg)}
+.project-marking .customer-project-hero-image {max-width:720px;aspect-ratio:720/454}
+.project-marking small {color:#666;font-size:14px;margin-top:-14px}
+.project-slotted .customer-project-hero-image {aspect-ratio:2}
+.customer-project-card-image img[src$="marking-review.webp"] {object-fit:contain}
+.records,.project-return {max-width:960px}
+.records dl,.order-summary dl {display:grid;grid-template-columns:30% 1fr;margin:26px 0}
+.records dt,.records dd,.order-summary dt,.order-summary dd {border-top:1px solid #ddd;padding:18px 10px;margin:0;font-size:16px}
+.records dt,.order-summary dt {font-weight:bold;color:#16181a}
+.records dd strong {color:#126044}
+.order-summary {background:#f6f7f8;border-top:4px solid #c00;padding:32px}
+.order-summary h3 {font-size:23px;font-weight:700}
+.order-summary dl {margin-bottom:0}
+.size-pair {display:flex;gap:14px;flex-wrap:wrap;margin:20px 0;font-size:20px;font-weight:700}
+.size-pair span {padding:8px 12px;background:#f5f6f7}
+.size-pair strong {color:#b00}
+.project-return {margin:0 auto 50px;text-align:center}
+.project-return a {color:#b00;font-weight:bold}
+@media(max-width:640px){
+  .customer-project-hero h1 {font-size:30px}
+  .project-slotted .customer-project-hero-image {aspect-ratio:4/3}
+  .order-summary {padding:20px}
+  .records dl,.order-summary dl {display:block}
+  .records dt,.order-summary dt {padding:14px 0 4px}
+  .records dd,.order-summary dd {padding:0 0 14px;border:0}
+}

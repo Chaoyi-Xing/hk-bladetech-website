@@ -2,9 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
-    <loc>https://www.hk-bladetech.com/contact/</loc>
+    <loc>https://www.hk-bladetech.com/customer-projects/slotted-machine-knives/</loc>
     
-    <lastmod>2026-10-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.hk-bladetech.com/customer-projects/three-hole-laser-marking/</loc>
+    
+    <lastmod>2026-12-14</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -13,178 +22,7 @@
   <url>
     <loc>https://www.hk-bladetech.com/customer-projects/european-shredder-cutter-inserts/</loc>
     
-    <lastmod>2026-10-11</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.hk-bladetech.com/corrugated-board-slitter-slotter-cut-off-knives/</loc>
-    
-    <lastmod>2026-10-11</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.hk-bladetech.com/how-to-measure-granulator-blade-replacement/</loc>
-    
-    <lastmod>2026-10-11</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.hk-bladetech.com/heat-treatment-secret-for-shredder-blades/</loc>
-    
-    <lastmod>2026-10-11</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.hk-bladetech.com/razor-shear-score-slitting-methods/</loc>
-    
-    <lastmod>2026-10-11</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.hk-bladetech.com/5-signs-to-replace-granulator-blades/</loc>
-    
-    <lastmod>2026-10-11</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.hk-bladetech.com/cumberland-vs-rapid-granulator-blades/</loc>
-    
-    <lastmod>2026-10-11</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.hk-bladetech.com/blade-materials/</loc>
-    
-    <lastmod>2026-10-11</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.hk-bladetech.com/how-to-choose-granulator-blade-material/</loc>
-    
-    <lastmod>2026-10-11</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.hk-bladetech.com/understanding-blade-hardness-hrc/</loc>
-    
-    <lastmod>2026-10-11</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.hk-bladetech.com/policies/payment.html</loc>
-    
-    <lastmod>2026-10-10</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.hk-bladetech.com/policies/terms.html</loc>
-    
-    <lastmod>2026-10-10</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.hk-bladetech.com/policies/return.html</loc>
-    
-    <lastmod>2026-10-10</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.hk-bladetech.com/policies/shipping.html</loc>
-    
-    <lastmod>2026-10-10</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.hk-bladetech.com/</loc>
-    
-    <lastmod>2026-10-10</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.hk-bladetech.com/industry-corrugated/</loc>
-    
-    <lastmod>2026-10-10</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.hk-bladetech.com/industry-film/</loc>
-    
-    <lastmod>2026-10-10</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.hk-bladetech.com/industry-shredding/</loc>
-    
-    <lastmod>2026-10-10</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.hk-bladetech.com/industry-plastics/</loc>
-    
-    <lastmod>2026-10-10</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.hk-bladetech.com/guides/</loc>
-    
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -193,16 +31,88 @@
   <url>
     <loc>https://www.hk-bladetech.com/customer-projects/</loc>
     
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-14</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   
   <url>
-    <loc>https://www.hk-bladetech.com/products/</loc>
+    <loc>https://www.hk-bladetech.com/contact/</loc>
     
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.hk-bladetech.com/how-to-measure-granulator-blade-replacement/</loc>
+    
+    <lastmod>2026-12-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.hk-bladetech.com/industry-plastics/</loc>
+    
+    <lastmod>2026-12-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.hk-bladetech.com/heat-treatment-secret-for-shredder-blades/</loc>
+    
+    <lastmod>2026-12-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.hk-bladetech.com/corrugated-board-slitter-slotter-cut-off-knives/</loc>
+    
+    <lastmod>2026-12-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.hk-bladetech.com/industry-film/</loc>
+    
+    <lastmod>2026-12-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.hk-bladetech.com/industry-corrugated/</loc>
+    
+    <lastmod>2026-12-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.hk-bladetech.com/</loc>
+    
+    <lastmod>2026-12-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.hk-bladetech.com/guides/</loc>
+    
+    <lastmod>2026-12-14</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -211,21 +121,176 @@
   <url>
     <loc>https://www.hk-bladetech.com/policies/privacy.html</loc>
     
-    <lastmod>2026-06-24</lastmod>
+    <lastmod>2026-12-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.hk-bladetech.com/policies/shipping.html</loc>
+    
+    <lastmod>2026-12-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.hk-bladetech.com/policies/return.html</loc>
+    
+    <lastmod>2026-12-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.hk-bladetech.com/policies/payment.html</loc>
+    
+    <lastmod>2026-12-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.hk-bladetech.com/policies/terms.html</loc>
+    
+    <lastmod>2026-12-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.hk-bladetech.com/5-signs-to-replace-granulator-blades/</loc>
+    
+    <lastmod>2026-12-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.hk-bladetech.com/razor-shear-score-slitting-methods/</loc>
+    
+    <lastmod>2026-12-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.hk-bladetech.com/cumberland-vs-rapid-granulator-blades/</loc>
+    
+    <lastmod>2026-12-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.hk-bladetech.com/industry-shredding/</loc>
+    
+    <lastmod>2026-12-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.hk-bladetech.com/blade-materials/</loc>
+    
+    <lastmod>2026-12-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.hk-bladetech.com/how-to-choose-granulator-blade-material/</loc>
+    
+    <lastmod>2026-12-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.hk-bladetech.com/understanding-blade-hardness-hrc/</loc>
+    
+    <lastmod>2026-12-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.hk-bladetech.com/products/</loc>
+    
+    <lastmod>2026-12-14</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   
 
-  <url>
-    <loc>https://www.hk-bladetech.com/</loc>
-    <lastmod>2026-10-11</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-  </url>
+  
 
   
 
   
+  <url><loc>https://www.hk-bladetech.com/products/ball-jewell-cg1620sx-bed/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/ball-jewell-cg1620sx-rotor/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/ball-jewell-mvp818-bed/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/ball-jewell-mvp818-rotor/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/conair-hg1412-bed/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/conair-hg1412-rotor/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/conair-tf1220-bed/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/conair-tf1220-rotor/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/cumberland-1012-bed/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/cumberland-1012-rotor/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/cumberland-1216-bed/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/cumberland-1216-rotor/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/cumberland-1828-bed/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/cumberland-1828-rotor/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/cumberland-50b-bed/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/cumberland-50b-rotor/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/cumberland-56u-bed/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/cumberland-56u-rotor-left/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/cumberland-56u-rotor-right/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/cumberland-x1400-bed/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/cumberland-x1400-rotor-left/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/cumberland-x1400-rotor-right/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/custom-corrugated-knives/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/dusenbery-circular-slitter/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/dusenbery-dish-slitter-10box/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/multivac-double-bevel-79915200947/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/multivac-single-bevel-79915200900/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/nelmor-g1012m1-bed/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/nelmor-g1012m1-rotor/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/nelmor-g1215m1-bed/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/nelmor-g1215m1-rotor/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/rapid-2036-bed/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/rapid-2036-rotor/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/rapid-cdh2442-bed/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/rapid-cdh2442-rotor/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/rapid-cdm2442-bed/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/rapid-cdm2442-rotor/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/tidland-class-i-dish-slitter/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/tidland-class-i-flat-slitter/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/tidland-class-ii-dish-slitter-5box/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/tidland-class-ii-shear-slitter-10box/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/tidland-class-iii-dish-slitter-d2/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/tidland-class-iii-flat-slitter-m2/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/vecoplan-40mm-concave-cutter/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/vecoplan-40mm-crown-cutter/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/vecoplan-60mm-concave-cutter/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/vecoplan-60mm-crown-cutter/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/vecoplan-rg32-counter-left/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/vecoplan-rg32-counter-right/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/weima-40mm-concave-cutter/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/weima-40mm-crown-cutter/</loc></url>
+  <url><loc>https://www.hk-bladetech.com/products/weima-wlk18/</loc></url>
 </urlset>

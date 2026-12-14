@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="yandex-verification" content="fd6e08b3f2c3fce7" />
@@ -7,14 +7,14 @@
   
   
   <title>Granulator, Shredder &amp; Slitter Blades — Factory-Direct | HK BladeTech (HK-Blade Tech)</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <link rel="canonical" href="https://www.hk-bladetech.com/">
-  <meta name="description" content="Drop-in replacement blades for Cumberland, Rapid, Vecoplan, Weima and more. Manufactured in Ma&#39;anshan, Anhui Province, China; supported from Hong Kong.">
+  <meta name="description" content="Replacement blades for Cumberland, Rapid, Vecoplan, Weima and more. Manufactured in Ma&#39;anshan, Anhui Province, China; supported from Hong Kong.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Granulator, Shredder &amp; Slitter Blades — Factory-Direct">
 <meta property="og:url" content="https://www.hk-bladetech.com/">
 <meta property="og:site_name" content="HK BladeTech (HK-Blade Tech)">
-<meta property="og:description" content="Drop-in replacement blades for Cumberland, Rapid, Vecoplan, Weima and more. Manufactured in Ma&#39;anshan, Anhui Province, China; supported from Hong Kong.">
+<meta property="og:description" content="Replacement blades for Cumberland, Rapid, Vecoplan, Weima and more. Manufactured in Ma&#39;anshan, Anhui Province, China; supported from Hong Kong.">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://www.hk-bladetech.com/images/home-hero-factory-bg2.webp">
 <meta property="article:author" content="HK BladeTech Team">
@@ -22,7 +22,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://www.hk-bladetech.com/images/home-hero-factory-bg2.webp">
   <meta name="twitter:title" content="Granulator, Shredder &amp; Slitter Blades — Factory-Direct">
-  <meta name="twitter:description" content="Drop-in replacement blades for Cumberland, Rapid, Vecoplan, Weima and more. Manufactured in Ma&#39;anshan, Anhui Province, China; supported from Hong Kong.">
+  <meta name="twitter:description" content="Replacement blades for Cumberland, Rapid, Vecoplan, Weima and more. Manufactured in Ma&#39;anshan, Anhui Province, China; supported from Hong Kong.">
   
 
   <link rel="icon" href="/favicon.ico?v=20261011-circle-82" type="image/x-icon">
@@ -106,7 +106,7 @@
   .dropdown-trigger:hover .arrow-desktop { transform: rotate(225deg) translate(-2px, -2px); }
   
   .dropdown-content { display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%); background-color: #fff; min-width: 260px; width: max-content; box-shadow: 0 10px 30px rgba(0,0,0,0.15); border-top: none; padding: 5px 0; z-index: 10001; border-radius: 4px; }
-  .dropdown:hover .dropdown-content { display: block; }
+  .dropdown:focus-within .dropdown-content, .dropdown:hover .dropdown-content { display: block; }
   .dropdown-content a { color: #222; font-size: 16px; font-weight: 500; white-space: nowrap; padding: 12px 20px; display: block; border-bottom: 1px solid #eee; text-decoration: none; text-align: left; transition: all 0.2s; }
   .dropdown-content a:last-child { border-bottom: none; }
   .dropdown-content a:hover { color: #cc0000; background-color: #f9f9f9; padding-left: 25px; }
@@ -117,7 +117,7 @@
   /* =========================================
      3. 手机端样式
      ========================================= */
-  @media (max-width: 768px) {
+  @media (max-width: 990px) {
     .custom-header { display: block; }
     .header-top { border-bottom: 1px solid #f0f0f0; height: auto; background: #fff; }
     .header-top-container { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 12px 15px; gap: 15px; box-sizing: border-box; }
@@ -161,6 +161,20 @@
     .mobile-dropdown-link:last-child { border-bottom: none; }
     .mobile-dropdown-link:active { background-color: #f5f5f5; color: #cc0000; }
   }
+  @media (max-width: 990px) {
+    .mobile-scroll-container { gap:8px; justify-content:space-between; padding:0 12px; }
+    .mobile-nav-item {font-size:clamp(12px,3.5vw,15px)}
+    #nav-contact-mobile { order: -1; color: #b40000; }
+    #nav-home-mobile { display:none; }
+    .header-top-container { gap: 10px; }
+    .header-logo img { height: clamp(26px, 9vw, 38px); }
+    .contact-text .email-link, .contact-text .whatsapp-link { font-size:clamp(12px,3.55vw,15px) !important; }
+    .header-search-input { font-size:16px; }
+  }
+  @media (min-width:991px) and (max-width:1120px) {
+    .header-search-wrapper { width:34vw; }
+    .header-top-container { gap:20px; }
+  }
 </style>
 
 <div class="custom-header">
@@ -174,7 +188,7 @@
         
         <form action="/products/" method="GET" style="margin:0; width:100%;">
           <input type="hidden" name="cat" value="all">
-          <input type="text" name="q" class="header-search-input" placeholder="Search by product name or number...">
+          <input type="search" aria-label="Search products" maxlength="100" name="q" class="header-search-input" placeholder="Search by product name or number...">
         </form>
         
       </div>
@@ -206,7 +220,7 @@
 
       <a href="/#custom-manufacturing" class="nav-item" id="nav-custom-desktop">Custom Manufacturing</a>
 
-      <a href="/contact" class="nav-item" id="nav-contact-desktop">Contact</a>
+      <a href="/contact/" class="nav-item" id="nav-contact-desktop">Request Quote</a>
       <a href="/#faq-section" class="nav-item">FAQs</a>
     </nav>
 
@@ -214,12 +228,12 @@
         <a href="/" class="mobile-nav-item" id="nav-home-mobile">Home</a>
         
         <div class="mobile-nav-item" id="nav-products-mobile" onclick="toggleMobilePanel('panel-products', this)">
-            Product Catalog <span class="mobile-nav-arrow"></span>
+            Catalog <span class="mobile-nav-arrow"></span>
         </div>
         
-        <a href="/#custom-manufacturing" class="mobile-nav-item" id="nav-custom-mobile">Custom Manufacturing</a>
+        <a href="/#custom-manufacturing" class="mobile-nav-item" id="nav-custom-mobile">Custom</a>
         
-        <a href="/contact" class="mobile-nav-item" id="nav-contact-mobile">Contact</a>
+        <a href="/contact/" class="mobile-nav-item" id="nav-contact-mobile">Request Quote</a>
         <a href="/#faq-section" class="mobile-nav-item">FAQs</a>
     </div>
 
@@ -282,7 +296,7 @@
       <div class="outer">
         <section id="main">
 
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+
 <link rel="stylesheet" href="/css/guide-cards.css?v=20261009-desktop1168">
 
 <script type="application/ld+json">
@@ -391,7 +405,7 @@
     max-width: none !important;
     object-fit: cover;
     object-position: center;
-    transform: scale(1.01);
+    transform: none;
   }
 
   .hero-overlay {
@@ -503,7 +517,7 @@
   .hero-controls {
     position: absolute;
     right: 8%;
-    bottom: 38px;
+    bottom: 12px;
     left: 8%;
     z-index: 10;
     display: flex;
@@ -1568,6 +1582,48 @@
       border-bottom: 0;
     }
   }
+  .hero-swiper .swiper-slide[hidden],.hero-swiper:not(.ready) .swiper-slide:not(:first-child){display:none}
+  .hero-pagination button {padding:0;border:0;cursor:pointer}
+  .hero-pagination .swiper-pagination-bullet {height:28px;background:linear-gradient(white,white) center/100% 3px no-repeat}
+  .hero-pagination .swiper-pagination-bullet-active {background-image:linear-gradient(#ef2929,#ef2929)}
+  @media(max-width:768px){
+    .hero-swiper .swiper-slide {padding:36px 20px 64px}
+    .hero-content-wrapper h1,.hero-content-wrapper h2 {font-size:clamp(28px,8vw,38px)}
+    .hero-content-wrapper p {font-size:16px;line-height:1.45;margin-bottom:24px}
+    .hero-overlay {background:linear-gradient(180deg,#080a0d38,#080a0dc4 39%,#080a0dee 90%)}
+    .hero-controls {bottom:14px}
+    .hero-nav{display:flex}
+  }
+  #about-us {scroll-margin-top:145px}
+  .story-container {margin-bottom:30px}
+  .story-section .project-feature-image {height:auto;min-height:260px;position:relative}
+  .story-section .project-feature-image img {position:absolute;inset:0}
+  .story-section+.industry-section {background:#f7f7f7}
+  .process-section {background:white}
+  .qc-section {background:#f7f7f7}
+  .blog-section {background:white}
+  @media(min-width:769px) and (max-width:1180px){
+    .hero-content-wrapper {width:68%}
+    .hero-content-wrapper h1,.hero-content-wrapper h2{font-size:clamp(32px,3.6vw,41px)}
+    .hero-btns a {min-width:175px}
+  }
+  @media(max-width:768px){
+    .hero-swiper .swiper-slide {padding-bottom:80px}
+    .hero-content-wrapper h1,.hero-content-wrapper h2 {margin-bottom:16px}
+    .hero-tagline{margin-bottom:16px}
+    .story-title {font-size:clamp(22px,5.7vw,30px)}
+    .story-text {text-align:left;font-size:16px}
+    .story-section .project-feature-image {min-height:220px}
+  }
+  .project-more {display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:1040px;margin:18px auto 0}
+  .project-more a {display:flex;align-items:center;gap:18px;border:1px solid #ddd;border-radius:7px;overflow:hidden;color:#111;padding-right:16px;line-height:1.35}
+  .project-more img {width:35%;height:134px;object-fit:cover}
+  .project-more a:first-child img {transform:rotate(180deg)}
+  .project-more small {display:block;font-size:12px;font-weight:700;text-transform:uppercase;color:#b00;margin-bottom:6px}
+  .project-more strong {font-size:18px;font-weight:750}
+  .project-more a:hover {border-color:#b00}
+  .all-projects {display:block;width:fit-content;margin:24px auto 0;color:#b00;font-weight:bold;font-size:16px}
+  @media(max-width:768px){.project-more{max-width:560px;grid-template-columns:1fr}.project-more strong{font-size:16px}.project-more img{height:116px}.project-more a{gap:12px;padding-right:10px}}
 </style>
 
 <div class="home-wrapper">
@@ -1580,11 +1636,11 @@
           <div class="hero-overlay"></div>
           <div class="hero-content-wrapper">
             <span class="hero-tagline">Granulator Blades</span>
-            <h1>Precision Blades for<br>Plastic Recycling Equipment</h1>
-            <p>Factory-direct replacement blades engineered for granulators and recycling machines.</p>
+            <h1>Replacement Blades for<br>Plastic Granulators</h1>
+            <p>Find rotor and bed knives by machine model, or send a drawing for a custom quote.</p>
             <div class="hero-btns">
               <a href="/products/?cat=granulator" class="btn-primary">View Products</a>
-              <a href="/contact" class="btn-white">Request Quote</a>
+              <a href="/contact/?cat=granulator" class="btn-white">Request Quote</a>
             </div>
           </div>
         </div>
@@ -1594,11 +1650,11 @@
           <div class="hero-overlay"></div>
           <div class="hero-content-wrapper">
             <span class="hero-tagline">Shredder Blades</span>
-            <h2>Heavy-Duty Cutting Solutions for Industrial Shredders</h2>
-            <p>Reliable replacement knives for demanding recycling applications.</p>
+            <h2>Shredder Blocks &amp;<br>Counter Knives</h2>
+            <p>Match a cutter profile, size or machine reference for your recycling line.</p>
             <div class="hero-btns">
               <a href="/products/?cat=shredder" class="btn-primary">View Products</a>
-              <a href="/contact" class="btn-white">Request Quote</a>
+              <a href="/contact/?cat=shredder" class="btn-white">Request Quote</a>
             </div>
           </div>
         </div>
@@ -1608,11 +1664,11 @@
           <div class="hero-overlay"></div>
           <div class="hero-content-wrapper">
             <span class="hero-tagline">Industrial Cutting Knives</span>
-            <h2>Custom Engineered Blades for Your Equipment</h2>
-            <p>OEM replacement and custom manufacturing solutions.</p>
+            <h2>Circular Knives for<br>Film &amp; Foil</h2>
+            <p>Specify the bore, outside diameter and edge profile for a slitter knife quote.</p>
             <div class="hero-btns">
               <a href="/products/?cat=circular" class="btn-primary">View Products</a>
-              <a href="/contact" class="btn-white">Request Quote</a>
+              <a href="/contact/?cat=circular" class="btn-white">Request Quote</a>
             </div>
           </div>
         </div>
@@ -1689,6 +1745,33 @@
     </div>
   </div>
 
+  <section class="story-section" id="about-us" aria-labelledby="who-we-are-heading">
+    <div class="story-container">
+      <span class="story-subtitle">HK BladeTech · How we work</span>
+      <h2 class="story-title" id="who-we-are-heading">Made in Ma’anshan, China.<br>Coordinated from Hong Kong.</h2>
+      <p class="story-text">Two knives can share a model number and still have different mounting holes. Our Hong Kong team checks the drawing with the factory in Ma’anshan, brings any questions back to you and coordinates inspection and shipping once you approve the specification.</p>
+    </div>
+    <div class="project-feature-card">
+      <a class="project-feature-image" href="/customer-projects/european-shredder-cutter-inserts/" aria-label="View the European trial order">
+        <img src="/images/customer-projects/european-shredder-cutter-inserts/trial-inserts.webp" alt="Finished gold-coloured shredder inserts in protective packing" loading="lazy" decoding="async">
+      </a>
+      <div class="project-feature-copy">
+        <span class="project-feature-location">Trial order · Germany</span>
+        <h3>Why we checked hardness in two places</h3>
+        <p>For a German trial order, we made shredder inserts from D2 steel with a TiN coating. A reading on the coated surface alone wouldn’t tell the buyer how hard the steel underneath was. We tested both surfaces and documented each measurement.</p>
+        <a class="project-feature-link" href="/customer-projects/european-shredder-cutter-inserts/#inspection-records">View inspection records</a>
+      </div>
+    </div>
+    <div class="project-more">
+      
+        <a href="/customer-projects/slotted-machine-knives/"><img src="/images/customer-projects/slotted-machine-knives/knives.webp" alt="" loading="lazy"><span><small>Workshop · Packing</small><strong>Two 398 mm Knives, Two Widths →</strong></span></a>
+      
+        <a href="/customer-projects/three-hole-laser-marking/"><img src="/images/customer-projects/three-hole-laser-marking/marking-review.webp" alt="" loading="lazy"><span><small>Türkiye · Custom marking</small><strong>Laser Marking for 500 Three-Hole Blades →</strong></span></a>
+      
+    </div>
+    <a class="all-projects" href="/customer-projects/">All customer projects →</a>
+  </section>
+
   <div class="industry-section" id="industries">
     <div class="section-intro">
       <h2 class="section-title">Industries We Serve</h2>
@@ -1734,24 +1817,6 @@
     </div>
   </div>
   
-  <section class="story-section" id="about-us" aria-labelledby="who-we-are-heading">
-      <div class="story-container">
-          <span class="story-subtitle">WHO WE ARE</span>
-          <h2 class="story-title" id="who-we-are-heading">China-Made Blades. Hong Kong Service &amp; Accountability.</h2>
-          <p class="story-text">Replacement industrial machine knives and custom cutting solutions, with manufacturing in Ma'anshan, Anhui Province, China and international customer support from Hong Kong.</p>
-          <div class="story-locations">
-              <div class="story-location">
-                  <h3>Ma'anshan, Anhui Province, China</h3>
-                  <p>Manufacturing &amp; Production</p>
-              </div>
-              <div class="story-location">
-                  <h3>Hong Kong</h3>
-                  <p>Customer Service &amp; Export Coordination</p>
-              </div>
-          </div>
-      </div>
-  </section>
-
   <div class="process-section" id="custom-manufacturing">
     <div class="section-intro">
       <h2 class="section-title">Custom Manufacturing Made Simple</h2>
@@ -1793,24 +1858,6 @@
       </div>
     </div>
   </div>
-
-  <section class="project-feature-section" aria-labelledby="project-feature-heading">
-    <div class="section-intro">
-      <h2 class="section-title" id="project-feature-heading">From Specification to Finished Blades</h2>
-      <p class="section-subtitle-text">A closer look at custom cutter inserts and the inspection work behind the finished batch.</p>
-    </div>
-    <div class="project-feature-card">
-      <a class="project-feature-image" href="/customer-projects/european-shredder-cutter-inserts/" aria-label="View the European customer project">
-        <img src="/images/customer-projects/european-shredder-cutter-inserts/finished-batch-overhead.jpg" alt="Overhead view of finished cutter inserts in their wooden crate" loading="lazy" decoding="async">
-      </a>
-      <div class="project-feature-copy">
-        <span class="project-feature-location">FEATURED PROJECT &middot; EUROPE</span>
-        <h3>Custom Shredder Cutter Inserts</h3>
-        <p>Custom D2 cutter inserts with TiN coating, inspected for dimensions and hardness before packing.</p>
-        <a class="project-feature-link" href="/customer-projects/european-shredder-cutter-inserts/">VIEW PROJECT DETAILS</a>
-      </div>
-    </div>
-  </section>
 
   <div class="qc-section">
       <div class="section-intro">
@@ -1919,7 +1966,7 @@
     <details class="faq-item">
       <summary>Why choose HK Blade Tech over local suppliers?</summary>
       <div class="faq-answer">
-        <p><strong>Factory Direct + Engineering Expertise.</strong> We eliminate middleman markups to deliver uncompromised quality at direct factory prices.</p>
+        <p><strong>Manufacturing in China, support from Hong Kong.</strong> We review drawings, confirm inspection requirements and coordinate export shipping with the factory in Ma'anshan.</p>
         <ul style="list-style-type: disc; padding-left: 25px; margin-top: 15px;">
             <li style="margin-bottom: 15px;"><strong>Material Options:</strong> D2, HSS, carbide and powder-metallurgy grades can be selected according to abrasion, impact load and target service life.</li>
             <li style="margin-bottom: 15px;"><strong>Precision Manufacturing:</strong> CNC grinding and dimensional inspection help control parallelism, hole position and cutting-edge geometry.</li>
@@ -1981,34 +2028,40 @@
   </div>
 </div>
 
-<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
 <script>
-  document.addEventListener('DOMContentLoaded', function () {
-    var heroSlider = document.querySelector('.hero-swiper');
-
-    if (heroSlider && typeof Swiper !== 'undefined') {
-      new Swiper(heroSlider, {
-        loop: true,
-        speed: 700,
-        autoplay: {
-          delay: 4000,
-          disableOnInteraction: false,
-          pauseOnMouseEnter: true
-        },
-        pagination: {
-          el: '.hero-pagination',
-          clickable: true
-        },
-        navigation: {
-          nextEl: '.hero-next',
-          prevEl: '.hero-prev'
-        },
-        keyboard: {
-          enabled: true
-        }
-      });
-    }
+(() => {
+  const slider = document.querySelector('.hero-swiper');
+  const slides = [...slider.querySelectorAll('.swiper-slide')];
+  let active = 0, start;
+  const dots = slides.map((slide,i) => {
+    const dot = document.createElement('button');
+    dot.type='button';
+    dot.className = 'swiper-pagination-bullet';
+    dot.setAttribute('aria-label',slide.querySelector('.hero-tagline').textContent);
+    dot.onclick=()=>show(i);
+    document.querySelector('.hero-pagination').appendChild(dot);
+    return dot;
   });
+  function show(next) {
+    active = (next+slides.length)%slides.length;
+    slides.forEach((slide,i)=>{
+      slide.hidden = i!==active;
+      dots[i].classList.toggle('swiper-pagination-bullet-active',i===active);
+      dots[i].setAttribute('aria-pressed',String(i===active));
+    });
+  }
+  show(0);
+  slider.classList.add('ready');
+  document.querySelector('.hero-next').onclick = ()=>show(active+1);
+  document.querySelector('.hero-prev').onclick = ()=>show(active-1);
+  slider.addEventListener('touchstart',e=>{start=e.touches[0]}, {passive:true});
+  slider.addEventListener('touchend',e=>{
+    if(!start)return;
+    const dx=e.changedTouches[0].clientX-start.clientX,dy=e.changedTouches[0].clientY-start.clientY;
+    if(Math.abs(dx)>Math.max(50,Math.abs(dy)))show(active+(dx<0?1:-1));
+    start=null;
+  });
+})();
 </script>
 </section>
       </div>
@@ -2328,6 +2381,7 @@
 
 
 
+    
   </div>
 </body>
 </html>
