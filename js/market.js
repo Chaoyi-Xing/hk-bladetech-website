@@ -30,13 +30,12 @@
   function sync(){
    const text=encodeURIComponent([document.querySelector('h1').textContent,fields.part_number.value,$('local-unit').textContent+' '+fields.quantity.value,fields.destination.value,fields.material.value,fields.message.value].join('\r\n'));
    $('local-email').href='mailto:info@hk-bladetech.com?subject=RFQ&body='+text;
-   $('local-wa').href='https://wa.me/85259319285?text='+text;
   }
   f.oninput=sync;sync();
  }
  if(!$('query'))return;
  const q=$('query'), tabs=[...document.querySelectorAll('[data-filter]')],swap=$('swap-list').pathname;
- const norm=s=>s.toLowerCase().replace(/[×*]/g,'x').normalize('NFD').replace(/[^a-z0-9ıđ]/g,'');
+ const norm=s=>s.toLowerCase().replace(/[×*]/g,'x').normalize('NFD').replace(/[^a-z0-9ıđ\u0400-\u04ff]/g,'');
  const rows=[...document.querySelectorAll('[data-family]')].map(r=>[r,norm(r.dataset.term),norm(r.dataset.term.replace(/\.00\b/g,''))]);
  let cat=tabs.some(a=>a.dataset.filter===args.get('cat'))?args.get('cat'):'all';
  q.value=(args.get('q')||'').slice(0,100);

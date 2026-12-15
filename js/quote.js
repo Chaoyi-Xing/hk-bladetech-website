@@ -32,7 +32,6 @@
     const body = encodeURIComponent(['Please quote the following blade:',...lines].join('\r\n'));
     const subject = encodeURIComponent('Blade enquiry'+(item?' - '+item.sku:''));
     document.querySelectorAll('.blade-contact-page a[href^="mailto:"]').forEach(a=>a.href='mailto:info@hk-bladetech.com?subject='+subject+'&body='+body);
-    document.querySelectorAll('.blade-contact-page a[href^="https://wa.me/"]').forEach(a=>a.href='https://wa.me/85259319285?text='+body);
   }
   qty.addEventListener('input', updateLinks);
   updateLinks();
