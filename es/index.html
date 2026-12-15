@@ -8,7 +8,10 @@
   
   <title>Cuchillas industriales según plano | HK BladeTech</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
   
+  
+  <link rel="alternate" hreflang="en" href="https://www.hk-bladetech.com/">
   
   <link rel="alternate" hreflang="de" href="https://www.hk-bladetech.com/de/">
   
@@ -22,8 +25,7 @@
   
   <link rel="alternate" hreflang="id" href="https://www.hk-bladetech.com/id/">
   
-  <link rel="alternate" hreflang="en" href="https://www.hk-bladetech.com/customer-projects/">
-  <link rel="alternate" hreflang="x-default" href="https://www.hk-bladetech.com/customer-projects/">
+  <link rel="alternate" hreflang="x-default" href="https://www.hk-bladetech.com/">
   
   <link rel="canonical" href="https://www.hk-bladetech.com/es/">
   <meta name="description" content="Fabricamos en Ma’anshan, China. Nuestro equipo de Hong Kong coordina las cotizaciones y la exportación. Elija un pedido similar al suyo para ver qué datos enviar.">
@@ -62,37 +64,131 @@
   
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css">
 
+  <link rel="stylesheet" href="/css/desk.css">
+  <link rel="stylesheet" href="/css/locale.css">
 <meta name="generator" content="Hexo 8.1.1"></head>
 
 <body>
   <main>
 <div class="buyer market">
-<div class="by-wrap">
-<div class="by-status">
-<a href="/es/"><img src="/images/logo-header.webp" width="192" alt="HK BladeTech"></a>
-<nav class="by-chips" aria-label="Languages"><a lang="en" href="/customer-projects/">English</a>
-<a lang="de" href="/de/" >Deutsch</a><a lang="vi" href="/vi/" >Tiếng Việt</a><a lang="tr" href="/tr/" >Türkçe</a><a lang="es" href="/es/" aria-current="page">Español</a><a lang="pt" href="/pt/" >Português</a><a lang="id" href="/id/" >Bahasa Indonesia</a></nav>
+<header class="site-top"><div class="local-top">
+<a class="local-logo" href="/es/" aria-label="Inicio"><img src="/images/logo-header.webp" width="192" alt="HK BladeTech"></a>
+<nav class="local-nav"><a href="/es/products/">Productos</a><a href="/es/parts/">Buscar pieza</a><a href="/es/#measure-now">Medir cuchilla</a><a href="/es/#projects">Proyectos</a><a class="mobile-local-quote" href="/es/contact/">Pedir cotización ↗</a></nav>
+
+<details class="lang-menu"><summary aria-label="Language · Español">
+<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>Español ▾</summary>
+<nav><a lang="en" hreflang="en" href="/" >English</a><a lang="de" hreflang="de" href="/de/" >Deutsch</a><a lang="vi" hreflang="vi" href="/vi/" >Tiếng Việt</a><a lang="tr" hreflang="tr" href="/tr/" >Türkçe</a><a lang="es" hreflang="es" href="/es/" aria-current="page">Español</a><a lang="pt" hreflang="pt" href="/pt/" >Português</a><a lang="id" hreflang="id" href="/id/" >Bahasa Indonesia</a></nav></details>
+<script>
+(()=>{
+ const d=document.currentScript.previousElementSibling;
+ document.addEventListener('click',e=>{if(!d.contains(e.target))d.open=false});
+ d.onkeydown=e=>{if(e.key==='Escape'){d.open=false;d.querySelector('summary').focus()}};
+ for(const a of d.querySelectorAll('a')){
+  const url=new URL(a.href);
+  for(const key of ['cat','q','shape','inquiry','qty','ref']){
+   const val=new URLSearchParams(location.search).get(key);
+   if(val&&/\/(parts|products|tools|contact)\/$/.test(url.pathname))url.searchParams.set(key,val);
+  }
+  if(location.hash==='#measure-now'&&/^(\/[a-z]{2})?\/$/.test(url.pathname))url.hash='measure-now';
+  if(location.pathname.includes('/products/')&&document.getElementById('quote-qty'))url.searchParams.set('qty',document.getElementById('quote-qty').value);
+  a.href=url.href;
+ }
+})();
+</script>
+
+<a class="local-quote" href="/es/contact/">Pedir cotización</a>
+</div></header>
+
+<section class="local-hero">
+<img src="/images/home-hero-factory-bg2.webp" alt="" fetchpriority="high">
+<div><small>Fabricación en China · Exportación desde nuestra oficina en Hong Kong</small><h1>Cuchillas industriales según plano</h1><p>Busque repuestos por modelo o medidas. Para fabricación a medida, envíe su plano.</p>
+<div class="local-buttons"><a href="#measure-now">Medir cuchilla ↓</a><a href="/es/products/">Productos →</a></div>
+</div></section>
+
+<section id="measure-now" class="desk" data-base="/es">
+<div class="desk-inner">
+<div class="desk-heading"><h2>Medidas y peso de la cuchilla</h2><a href="/es/parts/">Buscar pieza →</a></div>
+<div class="desk-main">
+<form id="measure">
+ <div class="desk-options" role="group" aria-label="Forma">
+ 
+ <button type="button" data-kind="bar" aria-pressed="true"><svg viewBox="0 0 32 24" aria-hidden="true"><rect x="2" y="7" width="28" height="10" rx="1"/><path d="M7 12h2m5 0h2m5 0h2"/></svg>Cuchilla recta</button>
+ <button type="button" data-kind="block" aria-pressed="false"><svg viewBox="0 0 32 24" aria-hidden="true"><rect x="6" y="2" width="20" height="20" rx="2"/><circle cx="16" cy="12" r="4"/></svg>Bloque cuadrado</button>
+ <button type="button" data-kind="ring" aria-pressed="false"><svg viewBox="0 0 32 24" aria-hidden="true"><circle cx="16" cy="12" r="10"/><circle cx="16" cy="12" r="4"/></svg>Cuchilla circular</button>
+ </div>
+ <select hidden id="shape" aria-label="Forma"><option value="bar">Cuchilla recta</option><option value="block">Bloque cuadrado</option><option value="ring">Cuchilla circular</option></select>
+ <div class="desk-fields">
+ 
+ 
+ <label><span id="a-name">Largo</span><input type="number" id="a" min="0.000001" step="any" max="1000000" inputmode="decimal" placeholder="—" value=""></label>
+ 
+ 
+ <label><span id="b-name">Ancho</span><input type="number" id="b" min="0.000001" step="any" max="1000000" inputmode="decimal" placeholder="—" value=""></label>
+ 
+ 
+ <label><span id="thick-name">Espesor</span><input type="number" id="thick" min="0.000001" step="any" max="1000000" inputmode="decimal" placeholder="—" value=""></label>
+ 
+ 
+ <label><span id="count-name">Cantidad</span><input type="number" id="count" min="1" step="1" max="1000000" inputmode="numeric" placeholder="—" value="1"></label>
+ 
+ </div><details class="desk-extra"><summary>Orificios, material y notas</summary><div class="desk-fields">
+ <label><span id="holes-name">Orificios</span><input type="number" id="holes" min="0" step="1" max="100" inputmode="numeric" placeholder="—" value=""></label>
+ 
+ 
+ <label><span id="pitch-name">Distancia entre centros</span><input type="number" id="pitch" min="0.000001" step="any" max="1000000" inputmode="decimal" placeholder="—" value=""></label>
+ 
+ 
+ <label><span id="bore-name">Diámetro de orificio</span><input type="number" id="bore" min="0.000001" step="any" max="1000000" inputmode="decimal" placeholder="—" value=""></label>
+ 
+ 
+ <label><span id="density-name">Densidad (g/cm³)</span><input type="number" id="density" min="0.000001" step="any" max="30" inputmode="decimal" placeholder="—" value="7.85"></label>
+ </div>
+ <label>Máquina o referencia<input id="model" maxlength="70"></label>
+ <label>Notas<textarea rows="2" id="remarks" maxlength="280"></textarea></label></details>
+ <div class="desk-links"><label>Unidad <select id="units"><option>mm</option><option>in</option></select></label><button type="button" id="example">Ver ejemplo</button><button type="reset">Borrar</button></div>
+</form>
+<div class="desk-view">
+ <div class="desk-drawing"><svg id="sketch" viewBox="0 0 500 250" role="img" aria-label="Croquis sin escala"></svg><small>Croquis sin escala</small></div>
+ <div class="desk-weight" aria-live="polite"><div><small>Por pieza</small><b id="one">—</b></div><div><small>Peso estimado</small><b id="total">—</b></div></div>
+ <small class="desk-calc">Peso en bruto sin embalaje. Solo se descuenta el orificio central de la cuchilla circular.</small>
+ <div id="measure-error" role="alert"></div><div id="similar"></div>
+ <pre id="summary"></pre><div class="desk-actions"><a id="draft" href="mailto:info@hk-bladetech.com">Pedir cotización ↗</a>
+ <button type="button" id="save">Imprimir / PDF</button><button type="button" id="copy-sheet">Copiar medidas</button></div>
+ <small id="tip">Adjunte el plano o fotos al correo.</small>
+</div>
+</div></div></section>
+<script type="application/json" id="sizes">[["cumberland-1012-rotor","Cumberland · 1012 · Cuchilla de rotor","bar",304.8,69.85,12.7],["cumberland-1012-bed","Cumberland · 1012 · Cuchilla fija","bar",311.15,54.1,12.7],["cumberland-1216-rotor","Cumberland · 1216 · Cuchilla de rotor","bar",406.4,85.7,12.7],["cumberland-1216-bed","Cumberland · 1216 · Cuchilla fija","bar",412.37,69.85,12.7],["cumberland-1828-rotor","Cumberland · 1828 · Cuchilla de rotor","bar",711.2,109.52,19.05],["cumberland-1828-bed","Cumberland · 1828 · Cuchilla fija","bar",717.55,96.82,22.22],["cumberland-50b-rotor","Cumberland · 50B · Cuchilla de rotor","bar",635,109.55,19.05],["cumberland-50b-bed","Cumberland · 50B · Cuchilla fija","bar",636.57,96.82,22.22],["cumberland-x1400-rotor-left","Cumberland · X1400 · Cuchilla de rotor · Izquierda","bar",709.63,111.12,19.05],["cumberland-x1400-rotor-right","Cumberland · X1400 · Cuchilla de rotor · Derecha","bar",709.63,111.12,19.05],["nelmor-g1012m1-rotor","Nelmor · G1012M1 · Cuchilla de rotor","bar",291.72,69.85,12.7],["nelmor-g1012m1-bed","Nelmor · G1012M1 · Cuchilla fija","bar",303.61,63.22,12.83],["nelmor-g1215m1-rotor","Nelmor · G1215M1 · Cuchilla de rotor","bar",368.3,92.08,15.88],["nelmor-g1215m1-bed","Nelmor · G1215M1 · Cuchilla fija","bar",380.19,69.98,16],["rapid-cdm2442-rotor","Rapid · CDM2442 · Cuchilla de rotor","bar",523.88,95.25,23.83],["rapid-cdm2442-bed","Rapid · CDM2442 · Cuchilla fija","bar",1119.99,46.05,29.97],["rapid-cdh2442-rotor","Rapid · CDH2442 · Cuchilla de rotor","bar",261.95,95.25,24],["rapid-2036-rotor","Rapid · 2036 · Cuchilla de rotor","bar",300,73,14],["rapid-2036-bed","Rapid · 2036 · Cuchilla fija","bar",324.66,73.15,14],["conair-hg1412-rotor","Conair · HG1412 · Cuchilla de rotor","bar",304.8,72.9,25.4],["conair-hg1412-bed","Conair · HG1412 · Cuchilla fija","bar",310.34,49.28,12.7],["conair-tf1220-rotor","Conair · TF1220 · Cuchilla de rotor","bar",508,73.02,25.4],["conair-tf1220-bed","Conair · TF1220 · Cuchilla fija","bar",513.54,49.28,12.7],["ball-jewell-mvp818-rotor","Ball & Jewell · MVP818 · Cuchilla de rotor","bar",444.5,66.68,9.52],["ball-jewell-mvp818-bed","Ball & Jewell · MVP818 · Cuchilla fija","bar",456.01,59.26,11.18],["ball-jewell-cg1620sx-rotor","Ball & Jewell · CG1620SX · Cuchilla de rotor","bar",509.57,73.02,19.05],["ball-jewell-cg1620sx-bed","Ball & Jewell · CG1620SX · Cuchilla fija","bar",506.73,69.85,19.05],["vecoplan-40mm-crown-cutter","Vecoplan · 40 mm · Bloque tipo corona","block",40,40,19.99],["vecoplan-60mm-crown-cutter","Vecoplan · 60 mm · Bloque tipo corona","block",60,60,30],["vecoplan-40mm-concave-cutter","Vecoplan · 40 mm · Bloque cóncavo","block",40,40,19.99],["vecoplan-60mm-concave-cutter","Vecoplan · 60 mm · Bloque cóncavo","block",59.99,59.99,30],["weima-40mm-crown-cutter","WEIMA · 40 mm · Bloque tipo corona","block",40,40,23.01],["weima-40mm-concave-cutter","WEIMA · 40 mm · Bloque cóncavo","block",40,40,23.01],["weima-wlk18","WEIMA · WLK-18 · Contracuchilla","bar",389.99,142.01,45.01],["multivac-single-bevel-79915200900","Multivac · 79.915.2009.00 · Cuchilla circular de bisel simple","ring",90,42.05,2],["multivac-double-bevel-79915200947","Multivac · 79.915.2009.47 · Cuchilla circular de doble bisel","ring",90,42.05,2],["tidland-class-ii-dish-slitter-5box","Maxcess Tidland · Class II · Cuchilla de plato","ring",150.01,80.06,2.49],["tidland-class-ii-shear-slitter-10box","Maxcess Tidland · Class II · Cuchilla de cizalla","ring",150,80,3.8],["tidland-class-iii-dish-slitter-d2","Maxcess Tidland · Class III · Cuchilla de plato","ring",200,80,4],["dusenbery-circular-slitter","Dusenbery · Cuchilla circular","ring",152.4,63.5,3.18],["dusenbery-dish-slitter-10box","Dusenbery · Cuchilla de plato","ring",105.61,81.08,1.24]]</script>
+<script type="application/json" id="measure-labels">{"title":"Medidas y peso de la cuchilla","measure":"Medir cuchilla","catalog":"Productos","parts":"Buscar pieza","quote":"Pedir cotización","cases":"Proyectos","home":"Inicio","bar":"Cuchilla recta","block":"Bloque cuadrado","ring":"Cuchilla circular","a":"Largo","b":"Ancho","thick":"Espesor","count":"Cantidad","od":"Diámetro exterior","id":"Diámetro interior","side":"Lado","holes":"Orificios","pitch":"Distancia entre centros","bore":"Diámetro de orificio","density":"Densidad","units":"Unidad","shape":"Forma","note":"Notas","model":"Máquina o referencia","more":"Orificios, material y notas","sample":"Ver ejemplo","example":"Ejemplo","clear":"Borrar","one":"Por pieza","total":"Peso estimado","print":"Imprimir / PDF","copy":"Copiar medidas","copied":"Copiado","manual":"Copiar selección","sketch":"Croquis sin escala","estimate":"Peso en bruto sin embalaje. Solo se descuenta el orificio central de la cuchilla circular.","invalid":"Revise las medidas, los orificios y la cantidad.","attach":"Adjunte el plano o fotos al correo.","similar":"Hasta 0,1 mm de diferencia · verificar ajuste","custom":"Envíe el plano para revisar medidas especiales.","hero":"Busque repuestos por modelo o medidas. Para fabricación a medida, envíe su plano.","factory":"Fabricación en China · Exportación desde nuestra oficina en Hong Kong","granulator":"Cuchillas para molinos de plástico","shredder":"Cuchillas para trituradoras","circular":"Cuchillas circulares de corte longitudinal","corrugated":"Cuchillas para cartón corrugado","rotor":"Cuchilla de rotor","bed":"Cuchilla fija","left":"Izquierda","right":"Derecha","counter":"Contracuchilla","concave":"Bloque cóncavo","crown":"Bloque tipo corona","single":"Cuchilla circular de bisel simple","double":"Cuchilla circular de doble bisel","dish":"Cuchilla de plato","flat":"Disco plano","shear":"Cuchilla de cizalla","all":"Todos","check":"Somos un proveedor independiente. Las marcas y los códigos sirven de referencia. Confirmamos compatibilidad, precio y plazo según el plano y la cantidad.","material":"Material","hard":"Dureza","box":"Cajas","piece":"Piezas","ref":"Solo referencia","source":"Fabricante","empty":"Sin resultados. Puede enviar un plano.","results":"Resultados","details":"Datos técnicos","drawing":"Se requiere plano","open":"Rotor abierto","staggered":"Rotor escalonado","set":"Juego","thread":"Paso de rosca","faq":"Preguntas frecuentes","q1":"¿Qué envío si no tengo plano?","a1":"Envíe fotos de la placa de la máquina, ambas caras y los orificios. Indique si la muestra ya se afiló.","q2":"¿Qué documentos de inspección hay?","a2":"Indique los criterios de aceptación de medidas y dureza. Confirmamos la documentación antes del pedido.","name":"Nombre","send":"Enviar solicitud","mail":"Correo electrónico","company":"Empresa","reply":"Respondemos en inglés. Envíe dibujos y fotos por correo.","supply":"Fabricación y control de calidad","process":"Primero cotejamos medidas y fijaciones con el plano. Acordamos material, rango de dureza y documentos de inspección antes del pedido.","threaded":"Con rosca","place":"Posición","toolSteel":"Acero para herramientas","size":"Medidas"}</script>
+<script src="/js/workbench.js?v=desk2" defer></script>
+
+<div class="local-band"><section class="local-width">
+<h2>Productos</h2>
+<form class="local-search" action="/es/parts/"><input aria-label="Máquina o referencia" name="q" placeholder="Máquina o referencia · 3530000057" maxlength="100"><button class="by-btn">Buscar pieza →</button></form>
+<div class="local-cats"><a href="/es/products/?cat=granulator"><img loading="lazy" src="/images/categories/cat-1.webp" alt=""><strong>Cuchillas para molinos de plástico →</strong></a><a href="/es/products/?cat=shredder"><img loading="lazy" src="/images/categories/cat-2.webp" alt=""><strong>Cuchillas para trituradoras →</strong></a><a href="/es/products/?cat=circular"><img loading="lazy" src="/images/categories/cat-3.webp" alt=""><strong>Cuchillas circulares de corte longitudinal →</strong></a><a href="/es/products/?cat=corrugated"><img loading="lazy" src="/images/categories/cat-4.webp" alt=""><strong>Cuchillas para cartón corrugado →</strong></a></div>
+</section></div>
+
+
+<section class="local-width" id="projects"><h2>Pedidos recientes</h2>
+<div class="by-cards">
+<a href="/es/398-mm/"><img loading="lazy" src="/images/customer-projects/slotted-machine-knives/knives.webp" alt=""><div><h3>Cuchillas rectas con cuatro ranuras →</h3><p>Un cliente de Vietnam necesitaba dos versiones de 398 mm de largo y 18 mm de espesor. Ambas tenían cuatro ranuras de montaje.</p></div></a>
+
+<a href="/es/shredder/"><img loading="lazy" src="/images/customer-projects/european-shredder-cutter-inserts/trial-inserts.webp" alt=""><div><h3>Insertos de corte para trituradoras →</h3><p>Un cliente alemán pidió un lote de prueba de 50 insertos de acero D2 con recubrimiento de TiN. La aceptación dependía de la dureza del acero base.</p></div></a>
+
+<a href="/es/laser/"><img loading="lazy" src="/images/customer-projects/three-hole-laser-marking/marking-review.webp" alt=""><div><h3>Cuchillas de tres orificios con marcado láser →</h3><p>Un pedido para Turquía incluía 500 cuchillas de acero con alto contenido de carbono. El diseño debía respetar los tres orificios.</p></div></a>
 </div>
 
-<header class="by-head">
-<div class="by-tag">HK BladeTech</div>
-<h1>Cuchillas industriales según plano</h1><p>Fabricamos en Ma’anshan, China. Nuestro equipo de Hong Kong coordina las cotizaciones y la exportación. Elija un pedido similar al suyo para ver qué datos enviar.</p>
-</header>
-
+<div class="local-about"><div><h2>Fabricación y control de calidad</h2><p>Fabricamos en Ma’anshan, China. Nuestro equipo de Hong Kong coordina las cotizaciones y la exportación. Elija un pedido similar al suyo para ver qué datos enviar.</p><p>Primero cotejamos medidas y fijaciones con el plano. Acordamos material, rango de dureza y documentos de inspección antes del pedido.</p></div>
+<div class="by-more"><h2>Preguntas frecuentes</h2><details><summary>¿Qué envío si no tengo plano?</summary><p>Envíe fotos de la placa de la máquina, ambas caras y los orificios. Indique si la muestra ya se afiló.</p></details><details><summary>¿Qué documentos de inspección hay?</summary><p>Indique los criterios de aceptación de medidas y dureza. Confirmamos la documentación antes del pedido.</p></details></div></div>
 <aside class="by-rfq"><div><a class="by-btn" href="mailto:info@hk-bladetech.com?subject=RFQ%20%C2%B7%20Cuchillas%20industriales%20seg%C3%BAn%20plano&amp;body=Cuchillas%20industriales%20seg%C3%BAn%20plano%0D%0A%0D%0AModelo%20de%20m%C3%A1quina%20y%20n%C3%BAmero%20de%20plano%20%E2%80%94%20%0D%0ACantidad%20por%20variante%20%E2%80%94%20%0D%0ACiudad%20y%20pa%C3%ADs%20de%20entrega%20%E2%80%94%20%0D%0A">Solicitar cotización por correo →</a><p>info@hk-bladetech.com</p></div>
 <div><strong>Datos para cotizar</strong><p>Modelo de máquina y número de plano · Cantidad por variante · Ciudad y país de entrega</p><small>Adjunte el plano o las fotos al correo. Respondemos en inglés.</small></div></aside>
 
-<h2>Pedidos recientes</h2>
-<div class="by-cards">
+</section>
 
-<a href="/es/398-mm/"><img src="/images/customer-projects/slotted-machine-knives/knives.webp" alt=""><div><h3>Cuchillas rectas con cuatro ranuras →</h3><p>Un cliente de Vietnam necesitaba dos versiones de 398 mm de largo y 18 mm de espesor. Ambas tenían cuatro ranuras de montaje.</p></div></a>
-
-<a href="/es/shredder/"><img src="/images/customer-projects/european-shredder-cutter-inserts/trial-inserts.webp" alt=""><div><h3>Insertos de corte para trituradoras →</h3><p>Un cliente alemán pidió un lote de prueba de 50 insertos de acero D2 con recubrimiento de TiN. La aceptación dependía de la dureza del acero base.</p></div></a>
-
-<a href="/es/laser/"><img src="/images/customer-projects/three-hole-laser-marking/marking-review.webp" alt=""><div><h3>Cuchillas de tres orificios con marcado láser →</h3><p>Un pedido para Turquía incluía 500 cuchillas de acero con alto contenido de carbono. El diseño debía respetar los tres orificios.</p></div></a>
+<footer class="local-band"><div class="local-width">
+<nav class="local-buttons"><a href="/es/">Inicio</a><a href="/es/products/">Productos</a><a href="/es/parts/">Buscar por referencia</a><a href="/es/tools/">Hoja de medidas</a><a href="/es/contact/">Pedir cotización</a></nav>
+<p>HK BladeTech · <a href="mailto:info@hk-bladetech.com">info@hk-bladetech.com</a> · <a target="_blank" rel="noopener" href="https://wa.me/85259319285">WhatsApp +852 5931 9285</a></p><small>Somos un proveedor independiente. Las marcas y los códigos sirven de referencia. Confirmamos compatibilidad, precio y plazo según el plano y la cantidad.</small></div></footer>
 </div>
-<nav class="by-status"><a href="/parts/">Buscar por referencia (EN) →</a><a href="/tools/">Hoja de medidas (EN) →</a><a href="/" lang="en">HK BladeTech · English</a></nav>
-</div></div>
+<script defer src="/js/market.js"></script>
 </main>
 </body>
 </html>

@@ -8,7 +8,10 @@
   
   <title>Facas industriais sob desenho | HK BladeTech</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
   
+  
+  <link rel="alternate" hreflang="en" href="https://www.hk-bladetech.com/">
   
   <link rel="alternate" hreflang="de" href="https://www.hk-bladetech.com/de/">
   
@@ -22,8 +25,7 @@
   
   <link rel="alternate" hreflang="id" href="https://www.hk-bladetech.com/id/">
   
-  <link rel="alternate" hreflang="en" href="https://www.hk-bladetech.com/customer-projects/">
-  <link rel="alternate" hreflang="x-default" href="https://www.hk-bladetech.com/customer-projects/">
+  <link rel="alternate" hreflang="x-default" href="https://www.hk-bladetech.com/">
   
   <link rel="canonical" href="https://www.hk-bladetech.com/pt/">
   <meta name="description" content="Fabricamos em Ma’anshan, na China. Nossa equipe em Hong Kong coordena as cotações e a exportação. Escolha um pedido parecido com o seu para conferir as medidas necessárias.">
@@ -62,37 +64,131 @@
   
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css">
 
+  <link rel="stylesheet" href="/css/desk.css">
+  <link rel="stylesheet" href="/css/locale.css">
 <meta name="generator" content="Hexo 8.1.1"></head>
 
 <body>
   <main>
 <div class="buyer market">
-<div class="by-wrap">
-<div class="by-status">
-<a href="/pt/"><img src="/images/logo-header.webp" width="192" alt="HK BladeTech"></a>
-<nav class="by-chips" aria-label="Languages"><a lang="en" href="/customer-projects/">English</a>
-<a lang="de" href="/de/" >Deutsch</a><a lang="vi" href="/vi/" >Tiếng Việt</a><a lang="tr" href="/tr/" >Türkçe</a><a lang="es" href="/es/" >Español</a><a lang="pt" href="/pt/" aria-current="page">Português</a><a lang="id" href="/id/" >Bahasa Indonesia</a></nav>
+<header class="site-top"><div class="local-top">
+<a class="local-logo" href="/pt/" aria-label="Início"><img src="/images/logo-header.webp" width="192" alt="HK BladeTech"></a>
+<nav class="local-nav"><a href="/pt/products/">Produtos</a><a href="/pt/parts/">Buscar peça</a><a href="/pt/#measure-now">Medir a faca</a><a href="/pt/#projects">Projetos</a><a class="mobile-local-quote" href="/pt/contact/">Pedir cotação ↗</a></nav>
+
+<details class="lang-menu"><summary aria-label="Language · Português">
+<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>Português ▾</summary>
+<nav><a lang="en" hreflang="en" href="/" >English</a><a lang="de" hreflang="de" href="/de/" >Deutsch</a><a lang="vi" hreflang="vi" href="/vi/" >Tiếng Việt</a><a lang="tr" hreflang="tr" href="/tr/" >Türkçe</a><a lang="es" hreflang="es" href="/es/" >Español</a><a lang="pt" hreflang="pt" href="/pt/" aria-current="page">Português</a><a lang="id" hreflang="id" href="/id/" >Bahasa Indonesia</a></nav></details>
+<script>
+(()=>{
+ const d=document.currentScript.previousElementSibling;
+ document.addEventListener('click',e=>{if(!d.contains(e.target))d.open=false});
+ d.onkeydown=e=>{if(e.key==='Escape'){d.open=false;d.querySelector('summary').focus()}};
+ for(const a of d.querySelectorAll('a')){
+  const url=new URL(a.href);
+  for(const key of ['cat','q','shape','inquiry','qty','ref']){
+   const val=new URLSearchParams(location.search).get(key);
+   if(val&&/\/(parts|products|tools|contact)\/$/.test(url.pathname))url.searchParams.set(key,val);
+  }
+  if(location.hash==='#measure-now'&&/^(\/[a-z]{2})?\/$/.test(url.pathname))url.hash='measure-now';
+  if(location.pathname.includes('/products/')&&document.getElementById('quote-qty'))url.searchParams.set('qty',document.getElementById('quote-qty').value);
+  a.href=url.href;
+ }
+})();
+</script>
+
+<a class="local-quote" href="/pt/contact/">Pedir cotação</a>
+</div></header>
+
+<section class="local-hero">
+<img src="/images/home-hero-factory-bg2.webp" alt="" fetchpriority="high">
+<div><small>Produção na China · Apoio à exportação em Hong Kong</small><h1>Facas industriais sob desenho</h1><p>Encontre facas de reposição por modelo ou medidas. Para peças sob medida, envie o desenho.</p>
+<div class="local-buttons"><a href="#measure-now">Medir a faca ↓</a><a href="/pt/products/">Produtos →</a></div>
+</div></section>
+
+<section id="measure-now" class="desk" data-base="/pt">
+<div class="desk-inner">
+<div class="desk-heading"><h2>Medidas e peso da faca</h2><a href="/pt/parts/">Buscar peça →</a></div>
+<div class="desk-main">
+<form id="measure">
+ <div class="desk-options" role="group" aria-label="Formato">
+ 
+ <button type="button" data-kind="bar" aria-pressed="true"><svg viewBox="0 0 32 24" aria-hidden="true"><rect x="2" y="7" width="28" height="10" rx="1"/><path d="M7 12h2m5 0h2m5 0h2"/></svg>Faca reta</button>
+ <button type="button" data-kind="block" aria-pressed="false"><svg viewBox="0 0 32 24" aria-hidden="true"><rect x="6" y="2" width="20" height="20" rx="2"/><circle cx="16" cy="12" r="4"/></svg>Bloco quadrado</button>
+ <button type="button" data-kind="ring" aria-pressed="false"><svg viewBox="0 0 32 24" aria-hidden="true"><circle cx="16" cy="12" r="10"/><circle cx="16" cy="12" r="4"/></svg>Faca circular</button>
+ </div>
+ <select hidden id="shape" aria-label="Formato"><option value="bar">Faca reta</option><option value="block">Bloco quadrado</option><option value="ring">Faca circular</option></select>
+ <div class="desk-fields">
+ 
+ 
+ <label><span id="a-name">Comprimento</span><input type="number" id="a" min="0.000001" step="any" max="1000000" inputmode="decimal" placeholder="—" value=""></label>
+ 
+ 
+ <label><span id="b-name">Largura</span><input type="number" id="b" min="0.000001" step="any" max="1000000" inputmode="decimal" placeholder="—" value=""></label>
+ 
+ 
+ <label><span id="thick-name">Espessura</span><input type="number" id="thick" min="0.000001" step="any" max="1000000" inputmode="decimal" placeholder="—" value=""></label>
+ 
+ 
+ <label><span id="count-name">Quantidade</span><input type="number" id="count" min="1" step="1" max="1000000" inputmode="numeric" placeholder="—" value="1"></label>
+ 
+ </div><details class="desk-extra"><summary>Furos, material e observações</summary><div class="desk-fields">
+ <label><span id="holes-name">Nº de furos</span><input type="number" id="holes" min="0" step="1" max="100" inputmode="numeric" placeholder="—" value=""></label>
+ 
+ 
+ <label><span id="pitch-name">Distância entre centros</span><input type="number" id="pitch" min="0.000001" step="any" max="1000000" inputmode="decimal" placeholder="—" value=""></label>
+ 
+ 
+ <label><span id="bore-name">Diâmetro do furo</span><input type="number" id="bore" min="0.000001" step="any" max="1000000" inputmode="decimal" placeholder="—" value=""></label>
+ 
+ 
+ <label><span id="density-name">Densidade (g/cm³)</span><input type="number" id="density" min="0.000001" step="any" max="30" inputmode="decimal" placeholder="—" value="7.85"></label>
+ </div>
+ <label>Máquina ou código da peça<input id="model" maxlength="70"></label>
+ <label>Observações<textarea rows="2" id="remarks" maxlength="280"></textarea></label></details>
+ <div class="desk-links"><label>Unidade <select id="units"><option>mm</option><option>in</option></select></label><button type="button" id="example">Usar exemplo</button><button type="reset">Limpar</button></div>
+</form>
+<div class="desk-view">
+ <div class="desk-drawing"><svg id="sketch" viewBox="0 0 500 250" role="img" aria-label="Esboço sem escala"></svg><small>Esboço sem escala</small></div>
+ <div class="desk-weight" aria-live="polite"><div><small>Por peça</small><b id="one">—</b></div><div><small>Peso estimado</small><b id="total">—</b></div></div>
+ <small class="desk-calc">Peso bruto sem embalagem. Só descontamos o furo central da faca circular.</small>
+ <div id="measure-error" role="alert"></div><div id="similar"></div>
+ <pre id="summary"></pre><div class="desk-actions"><a id="draft" href="mailto:info@hk-bladetech.com">Pedir cotação ↗</a>
+ <button type="button" id="save">Imprimir / PDF</button><button type="button" id="copy-sheet">Copiar medidas</button></div>
+ <small id="tip">Anexe fotos ou o desenho ao e-mail.</small>
+</div>
+</div></div></section>
+<script type="application/json" id="sizes">[["cumberland-1012-rotor","Cumberland · 1012 · Faca rotativa","bar",304.8,69.85,12.7],["cumberland-1012-bed","Cumberland · 1012 · Faca fixa","bar",311.15,54.1,12.7],["cumberland-1216-rotor","Cumberland · 1216 · Faca rotativa","bar",406.4,85.7,12.7],["cumberland-1216-bed","Cumberland · 1216 · Faca fixa","bar",412.37,69.85,12.7],["cumberland-1828-rotor","Cumberland · 1828 · Faca rotativa","bar",711.2,109.52,19.05],["cumberland-1828-bed","Cumberland · 1828 · Faca fixa","bar",717.55,96.82,22.22],["cumberland-50b-rotor","Cumberland · 50B · Faca rotativa","bar",635,109.55,19.05],["cumberland-50b-bed","Cumberland · 50B · Faca fixa","bar",636.57,96.82,22.22],["cumberland-x1400-rotor-left","Cumberland · X1400 · Faca rotativa · Esquerda","bar",709.63,111.12,19.05],["cumberland-x1400-rotor-right","Cumberland · X1400 · Faca rotativa · Direita","bar",709.63,111.12,19.05],["nelmor-g1012m1-rotor","Nelmor · G1012M1 · Faca rotativa","bar",291.72,69.85,12.7],["nelmor-g1012m1-bed","Nelmor · G1012M1 · Faca fixa","bar",303.61,63.22,12.83],["nelmor-g1215m1-rotor","Nelmor · G1215M1 · Faca rotativa","bar",368.3,92.08,15.88],["nelmor-g1215m1-bed","Nelmor · G1215M1 · Faca fixa","bar",380.19,69.98,16],["rapid-cdm2442-rotor","Rapid · CDM2442 · Faca rotativa","bar",523.88,95.25,23.83],["rapid-cdm2442-bed","Rapid · CDM2442 · Faca fixa","bar",1119.99,46.05,29.97],["rapid-cdh2442-rotor","Rapid · CDH2442 · Faca rotativa","bar",261.95,95.25,24],["rapid-2036-rotor","Rapid · 2036 · Faca rotativa","bar",300,73,14],["rapid-2036-bed","Rapid · 2036 · Faca fixa","bar",324.66,73.15,14],["conair-hg1412-rotor","Conair · HG1412 · Faca rotativa","bar",304.8,72.9,25.4],["conair-hg1412-bed","Conair · HG1412 · Faca fixa","bar",310.34,49.28,12.7],["conair-tf1220-rotor","Conair · TF1220 · Faca rotativa","bar",508,73.02,25.4],["conair-tf1220-bed","Conair · TF1220 · Faca fixa","bar",513.54,49.28,12.7],["ball-jewell-mvp818-rotor","Ball & Jewell · MVP818 · Faca rotativa","bar",444.5,66.68,9.52],["ball-jewell-mvp818-bed","Ball & Jewell · MVP818 · Faca fixa","bar",456.01,59.26,11.18],["ball-jewell-cg1620sx-rotor","Ball & Jewell · CG1620SX · Faca rotativa","bar",509.57,73.02,19.05],["ball-jewell-cg1620sx-bed","Ball & Jewell · CG1620SX · Faca fixa","bar",506.73,69.85,19.05],["vecoplan-40mm-crown-cutter","Vecoplan · 40 mm · Bloco tipo coroa","block",40,40,19.99],["vecoplan-60mm-crown-cutter","Vecoplan · 60 mm · Bloco tipo coroa","block",60,60,30],["vecoplan-40mm-concave-cutter","Vecoplan · 40 mm · Bloco côncavo","block",40,40,19.99],["vecoplan-60mm-concave-cutter","Vecoplan · 60 mm · Bloco côncavo","block",59.99,59.99,30],["weima-40mm-crown-cutter","WEIMA · 40 mm · Bloco tipo coroa","block",40,40,23.01],["weima-40mm-concave-cutter","WEIMA · 40 mm · Bloco côncavo","block",40,40,23.01],["weima-wlk18","WEIMA · WLK-18 · Contrafaca","bar",389.99,142.01,45.01],["multivac-single-bevel-79915200900","Multivac · 79.915.2009.00 · Faca circular de bisel simples","ring",90,42.05,2],["multivac-double-bevel-79915200947","Multivac · 79.915.2009.47 · Faca circular de bisel duplo","ring",90,42.05,2],["tidland-class-ii-dish-slitter-5box","Maxcess Tidland · Class II · Faca tipo prato","ring",150.01,80.06,2.49],["tidland-class-ii-shear-slitter-10box","Maxcess Tidland · Class II · Faca de cisalhamento","ring",150,80,3.8],["tidland-class-iii-dish-slitter-d2","Maxcess Tidland · Class III · Faca tipo prato","ring",200,80,4],["dusenbery-circular-slitter","Dusenbery · Faca circular","ring",152.4,63.5,3.18],["dusenbery-dish-slitter-10box","Dusenbery · Faca tipo prato","ring",105.61,81.08,1.24]]</script>
+<script type="application/json" id="measure-labels">{"title":"Medidas e peso da faca","measure":"Medir a faca","catalog":"Produtos","parts":"Buscar peça","quote":"Pedir cotação","cases":"Projetos","home":"Início","bar":"Faca reta","block":"Bloco quadrado","ring":"Faca circular","a":"Comprimento","b":"Largura","thick":"Espessura","count":"Quantidade","od":"Diâmetro externo","id":"Diâmetro interno","side":"Lado","holes":"Nº de furos","pitch":"Distância entre centros","bore":"Diâmetro do furo","density":"Densidade","units":"Unidade","shape":"Formato","note":"Observações","model":"Máquina ou código da peça","more":"Furos, material e observações","sample":"Usar exemplo","example":"Exemplo","clear":"Limpar","one":"Por peça","total":"Peso estimado","print":"Imprimir / PDF","copy":"Copiar medidas","copied":"Copiado","manual":"Copiar seleção","sketch":"Esboço sem escala","estimate":"Peso bruto sem embalagem. Só descontamos o furo central da faca circular.","invalid":"Confira as medidas, os furos e a quantidade.","attach":"Anexe fotos ou o desenho ao e-mail.","similar":"Diferença até 0,1 mm · confirmar encaixe","custom":"Envie o desenho para medidas especiais.","hero":"Encontre facas de reposição por modelo ou medidas. Para peças sob medida, envie o desenho.","factory":"Produção na China · Apoio à exportação em Hong Kong","granulator":"Facas para moinhos de plástico","shredder":"Facas para trituradores","circular":"Facas circulares de corte longitudinal","corrugated":"Facas para papelão ondulado","rotor":"Faca rotativa","bed":"Faca fixa","left":"Esquerda","right":"Direita","counter":"Contrafaca","concave":"Bloco côncavo","crown":"Bloco tipo coroa","single":"Faca circular de bisel simples","double":"Faca circular de bisel duplo","dish":"Faca tipo prato","flat":"Disco plano","shear":"Faca de cisalhamento","all":"Todos","check":"Somos fornecedores independentes. Marcas e códigos servem como referência. Confirmamos compatibilidade, preço e prazo conforme o desenho e a quantidade.","material":"Material","hard":"Dureza","box":"Caixas","piece":"Peças","ref":"Apenas referência","source":"Fabricante","empty":"Nenhum resultado. Envie um desenho.","results":"Resultados","details":"Dados técnicos","drawing":"Desenho necessário","open":"Rotor aberto","staggered":"Rotor escalonado","set":"Conjunto","thread":"Passo de rosca","faq":"Perguntas frequentes","q1":"O que enviar se não tenho desenho?","a1":"Envie fotos da placa da máquina, dos dois lados da faca e dos furos. Informe se a peça já foi reafiada.","q2":"Quais documentos de inspeção estão disponíveis?","a2":"Informe os critérios de dimensão e dureza na cotação. Confirmamos a documentação antes do pedido.","name":"Nome","send":"Enviar solicitação","mail":"E-mail","company":"Empresa","reply":"Respondemos em inglês. Envie desenhos e fotos por e-mail.","supply":"Fabricação e controle de qualidade","process":"Conferimos as dimensões e a fixação com o desenho. Antes do pedido, combinamos o material, a faixa de dureza e os documentos de inspeção.","threaded":"Com rosca","place":"Posição","toolSteel":"Aço ferramenta","size":"Dimensões"}</script>
+<script src="/js/workbench.js?v=desk2" defer></script>
+
+<div class="local-band"><section class="local-width">
+<h2>Produtos</h2>
+<form class="local-search" action="/pt/parts/"><input aria-label="Máquina ou código da peça" name="q" placeholder="Máquina ou código da peça · 3530000057" maxlength="100"><button class="by-btn">Buscar peça →</button></form>
+<div class="local-cats"><a href="/pt/products/?cat=granulator"><img loading="lazy" src="/images/categories/cat-1.webp" alt=""><strong>Facas para moinhos de plástico →</strong></a><a href="/pt/products/?cat=shredder"><img loading="lazy" src="/images/categories/cat-2.webp" alt=""><strong>Facas para trituradores →</strong></a><a href="/pt/products/?cat=circular"><img loading="lazy" src="/images/categories/cat-3.webp" alt=""><strong>Facas circulares de corte longitudinal →</strong></a><a href="/pt/products/?cat=corrugated"><img loading="lazy" src="/images/categories/cat-4.webp" alt=""><strong>Facas para papelão ondulado →</strong></a></div>
+</section></div>
+
+
+<section class="local-width" id="projects"><h2>Exemplos de pedidos</h2>
+<div class="by-cards">
+<a href="/pt/shredder/"><img loading="lazy" src="/images/customer-projects/european-shredder-cutter-inserts/trial-inserts.webp" alt=""><div><h3>Insertos de corte para trituradores →</h3><p>Um cliente alemão solicitou um lote piloto de 50 insertos de aço D2 com revestimento de TiN. A aceitação dependia da dureza do aço base.</p></div></a>
+
+<a href="/pt/398-mm/"><img loading="lazy" src="/images/customer-projects/slotted-machine-knives/knives.webp" alt=""><div><h3>Facas retas com quatro rasgos →</h3><p>Um cliente no Vietnã encomendou duas versões com comprimento de 398 mm e espessura de 18 mm. Ambas tinham quatro rasgos de fixação.</p></div></a>
+
+<a href="/pt/laser/"><img loading="lazy" src="/images/customer-projects/three-hole-laser-marking/marking-review.webp" alt=""><div><h3>Lâminas de três furos com gravação a laser →</h3><p>Um pedido para a Turquia incluía 500 lâminas de aço de alto carbono. A arte precisava caber ao redor dos três furos.</p></div></a>
 </div>
 
-<header class="by-head">
-<div class="by-tag">HK BladeTech</div>
-<h1>Facas industriais sob desenho</h1><p>Fabricamos em Ma’anshan, na China. Nossa equipe em Hong Kong coordena as cotações e a exportação. Escolha um pedido parecido com o seu para conferir as medidas necessárias.</p>
-</header>
-
+<div class="local-about"><div><h2>Fabricação e controle de qualidade</h2><p>Fabricamos em Ma’anshan, na China. Nossa equipe em Hong Kong coordena as cotações e a exportação. Escolha um pedido parecido com o seu para conferir as medidas necessárias.</p><p>Conferimos as dimensões e a fixação com o desenho. Antes do pedido, combinamos o material, a faixa de dureza e os documentos de inspeção.</p></div>
+<div class="by-more"><h2>Perguntas frequentes</h2><details><summary>O que enviar se não tenho desenho?</summary><p>Envie fotos da placa da máquina, dos dois lados da faca e dos furos. Informe se a peça já foi reafiada.</p></details><details><summary>Quais documentos de inspeção estão disponíveis?</summary><p>Informe os critérios de dimensão e dureza na cotação. Confirmamos a documentação antes do pedido.</p></details></div></div>
 <aside class="by-rfq"><div><a class="by-btn" href="mailto:info@hk-bladetech.com?subject=RFQ%20%C2%B7%20Facas%20industriais%20sob%20desenho&amp;body=Facas%20industriais%20sob%20desenho%0D%0A%0D%0AModelo%20da%20m%C3%A1quina%20e%20n%C3%BAmero%20do%20desenho%20%E2%80%94%20%0D%0AQuantidade%20por%20vers%C3%A3o%20%E2%80%94%20%0D%0ACidade%20e%20pa%C3%ADs%20de%20entrega%20%E2%80%94%20%0D%0A">Solicitar cotação por e-mail →</a><p>info@hk-bladetech.com</p></div>
 <div><strong>Dados para a cotação</strong><p>Modelo da máquina e número do desenho · Quantidade por versão · Cidade e país de entrega</p><small>Anexe o desenho ou as fotos ao e-mail. Respondemos em inglês.</small></div></aside>
 
-<h2>Exemplos de pedidos</h2>
-<div class="by-cards">
+</section>
 
-<a href="/pt/shredder/"><img src="/images/customer-projects/european-shredder-cutter-inserts/trial-inserts.webp" alt=""><div><h3>Insertos de corte para trituradores →</h3><p>Um cliente alemão solicitou um lote piloto de 50 insertos de aço D2 com revestimento de TiN. A aceitação dependia da dureza do aço base.</p></div></a>
-
-<a href="/pt/398-mm/"><img src="/images/customer-projects/slotted-machine-knives/knives.webp" alt=""><div><h3>Facas retas com quatro rasgos →</h3><p>Um cliente no Vietnã encomendou duas versões com comprimento de 398 mm e espessura de 18 mm. Ambas tinham quatro rasgos de fixação.</p></div></a>
-
-<a href="/pt/laser/"><img src="/images/customer-projects/three-hole-laser-marking/marking-review.webp" alt=""><div><h3>Lâminas de três furos com gravação a laser →</h3><p>Um pedido para a Turquia incluía 500 lâminas de aço de alto carbono. A arte precisava caber ao redor dos três furos.</p></div></a>
+<footer class="local-band"><div class="local-width">
+<nav class="local-buttons"><a href="/pt/">Início</a><a href="/pt/products/">Produtos</a><a href="/pt/parts/">Buscar por código</a><a href="/pt/tools/">Ficha de medidas</a><a href="/pt/contact/">Pedir cotação</a></nav>
+<p>HK BladeTech · <a href="mailto:info@hk-bladetech.com">info@hk-bladetech.com</a> · <a target="_blank" rel="noopener" href="https://wa.me/85259319285">WhatsApp +852 5931 9285</a></p><small>Somos fornecedores independentes. Marcas e códigos servem como referência. Confirmamos compatibilidade, preço e prazo conforme o desenho e a quantidade.</small></div></footer>
 </div>
-<nav class="by-status"><a href="/parts/">Buscar por código (EN) →</a><a href="/tools/">Ficha de medidas (EN) →</a><a href="/" lang="en">HK BladeTech · English</a></nav>
-</div></div>
+<script defer src="/js/market.js"></script>
 </main>
 </body>
 </html>
