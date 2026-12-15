@@ -150,6 +150,7 @@
   .btn-red-outline:hover { background-color: #cc0000; color: #fff; }
 </style>
 <link rel="stylesheet" href="/css/technical-guide-article.css">
+<link rel="stylesheet" href="/css/locale.css">
 </head>
 <body>
 
@@ -164,6 +165,9 @@
           <input type="text" name="q" class="header-search-input" placeholder="Search by product name or number...">
         </form>
       </div>
+      <details class="lang-menu"><summary aria-label="Language · English">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>English ▾</summary>
+      <nav><a lang="en" hreflang="en" href="/" aria-current="page">English</a><a lang="de" hreflang="de" href="/de/">Deutsch</a><a lang="vi" hreflang="vi" href="/vi/">Tiếng Việt</a><a lang="tr" hreflang="tr" href="/tr/">Türkçe</a><a lang="es" hreflang="es" href="/es/">Español</a><a lang="pt" hreflang="pt" href="/pt/">Português</a><a lang="id" hreflang="id" href="/id/">Bahasa Indonesia</a><a lang="ru" hreflang="ru" href="/ru/">Русский</a></nav></details>
       <div class="header-contact-info">
         <div class="contact-icon">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"></path><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path></svg>
@@ -193,16 +197,18 @@
           <a href="/products/?cat=corrugated">Corrugated Knives</a>
         </div>
       </div>
+      <a href="/#measure-now" class="nav-item">Measure a Blade</a>
       <a href="/#custom-manufacturing" class="nav-item">Custom Manufacturing</a>
-      <a href="/contact" class="nav-item">Contact</a>
+      <a href="/contact/" class="nav-item">Request Quote</a>
       <a href="/#faq-section" class="nav-item">FAQs</a>
     </nav>
 
     <div class="mobile-scroll-container">
       <a href="/" class="mobile-nav-item">Home</a>
       <div class="mobile-nav-item" onclick="toggleMobilePanel('panel-products', this)">Product Catalog</div>
-      <a href="/#custom-manufacturing" class="mobile-nav-item">Custom Manufacturing</a>
-      <a href="/contact" class="mobile-nav-item">Contact</a>
+      <a href="/#measure-now" class="mobile-nav-item">Measure</a>
+      <a href="/contact/" class="mobile-nav-item">Request Quote</a>
+      <a href="/#faq-section" class="mobile-nav-item">FAQs</a>
     </div>
 
     <div class="mobile-dropdown-panel-container">
